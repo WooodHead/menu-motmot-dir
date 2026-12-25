@@ -1,0 +1,472 @@
+{
+  "slug": "direct-online-ordering-vs-marketplace-fees-2026",
+  "title": "Direct Online Ordering Pricing 2026: Flat Monthly vs Per-Order Fees",
+  "subtitle": "Monthly order-volume break-even math across verified 2026 USD plans from Owner.com, ChowNow, and GloriaFood compared against illustrative marketplace commissions.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational restaurant software pricing reference only; does not constitute food-safety/HACCP certification, liquor-licensing advice, payroll/tip-credit tax compliance, or PCI-DSS compliance sign-off.",
+  "sections": [
+    {
+      "heading": "Why Direct Ordering Pricing Determines Off-Premise Margin",
+      "paragraphs": [
+        "Every restaurant running pickup or delivery faces a straightforward math question: how much of each online ticket stays in your bank account instead of going to software fees or marketplace commissions? Across the 171 surviving hospitality platforms in our 2026 directory, 33 focus on online ordering. Most do not publish full pricing sheets online, leaving only three commercial or freemium direct-ordering vendors with live-verified 2026 USD rate cards: Owner.com, ChowNow, and GloriaFood.",
+        "Those three rate cards neatly represent every pricing model operators encounter when building a commission-free web and mobile channel. Owner.com offers both a hybrid option ($249 per month plus a 5% per-order restaurant fee) and a flat subscription ($499 per month with no per-order fee). ChowNow charges commission-free tiered monthly or annual subscriptions across Launch, Grow, and Elevate. GloriaFood keeps its core ordering and reservations widget free and sells modular add-ons for online payments, a branded app, and promotions.",
+        "Because percentage fees grow linearly with sales while flat subscriptions stay fixed, choosing the right plan depends heavily on how much monthly direct revenue each storefront processes. An emerging takeout counter doing $1,500 per month in online sales faces completely different break-even math than a mature neighborhood restaurant doing $20,000 per month."
+      ],
+      "bullets": [
+        "Hybrid fee (Owner.com Flexible): lower monthly base ($249/mo) paired with a 5% per-order fee charged to the restaurant.",
+        "Commission-free flat tier (Owner.com Flat Rate and ChowNow): predictable monthly invoice that rewards higher order volume.",
+        "Freemium modular stack (GloriaFood): $0/mo core widget, then optional add-ons capped at $97/mo per location for all three listed modules.",
+        "Illustrative third-party marketplace benchmarks (15%, 20%, 25%, and 30%) are included strictly as sensitivity math, not vendor-specific verified quotes."
+      ]
+    },
+    {
+      "heading": "Verified 2026 Direct Online Ordering Rate Cards",
+      "paragraphs": [
+        "All vendor fees below were verified directly from official pricing pages on December 25, 2026. Payment card processing fees paid to underlying payment processors and optional third-party courier dispatch fees should be evaluated separately from the software platform fees shown here.",
+        "Notice the discount structure inside ChowNow's three plans. Committing to annual billing reduces Launch from $249 to $229 per month (saving $240 per year per location, or 8.0%), Grow from $349 to $319 per month (saving $360 per year, or 8.6%), and Elevate from $449 to $409 per month (saving $480 per year, or 8.9%)."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Plan / Module",
+          "Monthly Billing",
+          "Annual Billing",
+          "Per-Order Restaurant Fee"
+        ],
+        "rows": [
+          [
+            "Owner.com",
+            "Flexible",
+            "$249/mo per location",
+            "Not listed separately",
+            "5% per order"
+          ],
+          [
+            "Owner.com",
+            "Flat Rate",
+            "$499/mo per location",
+            "Not listed separately",
+            "None (0%)"
+          ],
+          [
+            "ChowNow",
+            "Launch",
+            "$249/mo per location",
+            "$229/mo per location",
+            "None (commission-free)"
+          ],
+          [
+            "ChowNow",
+            "Grow",
+            "$349/mo per location",
+            "$319/mo per location",
+            "None (commission-free)"
+          ],
+          [
+            "ChowNow",
+            "Elevate",
+            "$449/mo per location",
+            "$409/mo per location",
+            "None (commission-free)"
+          ],
+          [
+            "GloriaFood",
+            "Core ordering & reservations widget",
+            "$0/mo per location",
+            "$0/mo per location",
+            "Free core widget"
+          ],
+          [
+            "GloriaFood",
+            "Online Payments add-on",
+            "$29/mo per location",
+            "See official quote",
+            "Add-on fee only"
+          ],
+          [
+            "GloriaFood",
+            "Branded App add-on",
+            "$49/mo per location",
+            "See official quote",
+            "Add-on fee only"
+          ],
+          [
+            "GloriaFood",
+            "Promo add-on (all 3 = $97/mo)",
+            "$19/mo per location",
+            "See official quote",
+            "Add-on fee only"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Monthly Cost Curve: Direct Ordering Plans vs Illustrative Commissions",
+      "paragraphs": [
+        "The cleanest way to visualize hybrid versus flat subscriptions is to calculate total monthly platform spend across a range of direct online sales from $1,000 up to $50,000 per storefront. Every row also displays illustrative third-party marketplace commission bills at 15%, 20%, 25%, and 30% on the exact same gross order volume.",
+        "One finding jumps off the page immediately. At $5,000 per month in online orders, Owner.com Flexible ($249 plus 5% of $5,000, which equals $250) hits exactly $499 per month, matching Owner.com Flat Rate dollar for dollar. Above $5,000 per month, staying on Flexible adds $50 in avoidable fees for every extra $1,000 in sales."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Online Sales",
+          "Owner.com Flex ($249+5%)",
+          "Owner.com Flat ($499)",
+          "ChowNow Launch (Ann / Mo)",
+          "ChowNow Grow (Ann / Mo)",
+          "ChowNow Elevate (Ann / Mo)",
+          "GloriaFood Full ($97)",
+          "Illustrative 20% Comm.",
+          "Illustrative 30% Comm."
+        ],
+        "rows": [
+          [
+            "$1,000",
+            "$299",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$200",
+            "$300"
+          ],
+          [
+            "$2,000",
+            "$349",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$400",
+            "$600"
+          ],
+          [
+            "$3,000",
+            "$399",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$600",
+            "$900"
+          ],
+          [
+            "$5,000",
+            "$499",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$1,000",
+            "$1,500"
+          ],
+          [
+            "$7,500",
+            "$624",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$1,500",
+            "$2,250"
+          ],
+          [
+            "$10,000",
+            "$749",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$2,000",
+            "$3,000"
+          ],
+          [
+            "$15,000",
+            "$999",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$3,000",
+            "$4,500"
+          ],
+          [
+            "$20,000",
+            "$1,249",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$4,000",
+            "$6,000"
+          ],
+          [
+            "$30,000",
+            "$1,749",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$6,000",
+            "$9,000"
+          ],
+          [
+            "$50,000",
+            "$2,749",
+            "$499",
+            "$229 / $249",
+            "$319 / $349",
+            "$409 / $449",
+            "$97",
+            "$10,000",
+            "$15,000"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Owner.com Flexible vs Flat Rate: Order-Count Break-Even Guide",
+      "paragraphs": [
+        "Most restaurant owners track orders per day rather than raw monthly gross sales. Translating the $5,000 per-month Owner.com crossover into ticket counts makes the upgrade decision effortless to check right inside your POS weekly sales report.",
+        "For example, if your average direct online ticket is $35, crossing 143 orders per month (fewer than five orders per day) pushes Owner.com Flexible past $499 per month. At a $50 average family-style takeout order, you hit break-even at exactly 100 orders per month, or roughly three to four orders per day. Over a full year, a restaurant doing $20,000 per month in online sales pays $14,988 on Flexible versus $5,988 on Flat Rate, a $9,000 annual difference for the exact same gross order volume."
+      ],
+      "table": {
+        "headers": [
+          "Average Direct Order Ticket",
+          "Monthly Orders to Reach $5,000",
+          "Rough Daily Orders (30-Day Mo)",
+          "Annual Cost at $10k/mo (Flex vs Flat)",
+          "Annual Penalty of Staying on Flex at $10k/mo"
+        ],
+        "rows": [
+          [
+            "$20",
+            "250 orders",
+            "8.3 orders/day",
+            "$8,988 vs $5,988",
+            "+$3,000/yr extra"
+          ],
+          [
+            "$25",
+            "200 orders",
+            "6.7 orders/day",
+            "$8,988 vs $5,988",
+            "+$3,000/yr extra"
+          ],
+          [
+            "$35",
+            "143 orders",
+            "4.8 orders/day",
+            "$8,988 vs $5,988",
+            "+$3,000/yr extra"
+          ],
+          [
+            "$50",
+            "100 orders",
+            "3.3 orders/day",
+            "$8,988 vs $5,988",
+            "+$3,000/yr extra"
+          ],
+          [
+            "$75",
+            "67 orders",
+            "2.2 orders/day",
+            "$8,988 vs $5,988",
+            "+$3,000/yr extra"
+          ],
+          [
+            "$100",
+            "50 orders",
+            "1.7 orders/day",
+            "$8,988 vs $5,988",
+            "+$3,000/yr extra"
+          ]
+        ]
+      },
+      "bullets": [
+        "Owner.com Flexible ($249 + 5%) vs ChowNow Launch monthly ($249): ChowNow Launch is equal at $0 sales and cheaper on every single paid order.",
+        "Owner.com Flexible vs ChowNow Grow: break-even occurs at $1,400/mo vs Grow annual ($319) and $2,000/mo vs Grow monthly ($349).",
+        "Owner.com Flexible vs ChowNow Elevate: break-even occurs at $3,200/mo vs Elevate annual ($409) and $4,000/mo vs Elevate monthly ($449).",
+        "At $15,000/mo in online sales, Owner.com Flat Rate ($5,988/yr) saves $6,000/yr versus staying on Owner.com Flexible ($11,988/yr); at $30,000/mo, the annual savings jump to $15,000/yr."
+      ]
+    },
+    {
+      "heading": "Break-Even Direct Sales Needed to Beat Illustrative Marketplace Commissions",
+      "paragraphs": [
+        "Direct ordering platforms rarely replace marketplace discovery overnight, so the smartest budgeting approach calculates how much repeat guest demand you must shift away from high-commission apps to cover your monthly software subscription. Divide the flat monthly fee by the illustrative commission percentage (or by commission minus 5% for Owner.com Flexible) to find the exact shifted-sales threshold.",
+        "Even under a conservative 15% illustrative marketplace commission, modest order volume pays for direct software quickly. GloriaFood Online Payments ($29/mo) breaks even after shifting just $193 per month in sales (around six $35 orders). ChowNow Launch monthly ($249/mo) breaks even at $1,660 per month (about 48 orders at $35). Owner.com Flat Rate ($499/mo) breaks even at $3,327 per month under a 15% commission scenario, or just $1,663 per month under a 30% scenario."
+      ],
+      "table": {
+        "headers": [
+          "Direct Ordering Option",
+          "Monthly Platform Fee",
+          "Break-Even vs 15%",
+          "Break-Even vs 20%",
+          "Break-Even vs 25%",
+          "Break-Even vs 30%"
+        ],
+        "rows": [
+          [
+            "GloriaFood Online Payments",
+            "$29/mo",
+            "$193/mo",
+            "$145/mo",
+            "$116/mo",
+            "$97/mo"
+          ],
+          [
+            "GloriaFood Payments + App",
+            "$78/mo",
+            "$520/mo",
+            "$390/mo",
+            "$312/mo",
+            "$260/mo"
+          ],
+          [
+            "GloriaFood Full Stack",
+            "$97/mo",
+            "$647/mo",
+            "$485/mo",
+            "$388/mo",
+            "$323/mo"
+          ],
+          [
+            "ChowNow Launch (annual)",
+            "$229/mo",
+            "$1,527/mo",
+            "$1,145/mo",
+            "$916/mo",
+            "$763/mo"
+          ],
+          [
+            "ChowNow Launch (monthly)",
+            "$249/mo",
+            "$1,660/mo",
+            "$1,245/mo",
+            "$996/mo",
+            "$830/mo"
+          ],
+          [
+            "Owner.com Flexible",
+            "$249 + 5%",
+            "$2,490/mo",
+            "$1,660/mo",
+            "$1,245/mo",
+            "$996/mo"
+          ],
+          [
+            "ChowNow Grow (annual)",
+            "$319/mo",
+            "$2,127/mo",
+            "$1,595/mo",
+            "$1,276/mo",
+            "$1,063/mo"
+          ],
+          [
+            "ChowNow Grow (monthly)",
+            "$349/mo",
+            "$2,327/mo",
+            "$1,745/mo",
+            "$1,396/mo",
+            "$1,163/mo"
+          ],
+          [
+            "ChowNow Elevate (annual)",
+            "$409/mo",
+            "$2,727/mo",
+            "$2,045/mo",
+            "$1,636/mo",
+            "$1,363/mo"
+          ],
+          [
+            "ChowNow Elevate (monthly)",
+            "$449/mo",
+            "$2,993/mo",
+            "$2,245/mo",
+            "$1,796/mo",
+            "$1,497/mo"
+          ],
+          [
+            "Owner.com Flat Rate",
+            "$499/mo",
+            "$3,327/mo",
+            "$2,495/mo",
+            "$1,996/mo",
+            "$1,663/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Multi-Location Scaling and Self-Hosted Alternatives",
+      "paragraphs": [
+        "Every verified commercial direct-ordering vendor above prices per location, meaning multi-unit groups multiply fees linearly. At 5 locations, GloriaFood Full Stack totals $485 per month ($5,820 per year), ChowNow Launch annual totals $1,145 per month ($13,740 per year), ChowNow Grow annual totals $1,595 per month ($19,140 per year), ChowNow Elevate annual totals $2,045 per month ($24,540 per year), and Owner.com Flat Rate totals $2,495 per month ($29,940 per year).",
+        "At 10 locations, those annual numbers double to $11,640 on GloriaFood Full Stack, $27,480 on ChowNow Launch annual, $38,280 on ChowNow Grow annual, $49,080 on ChowNow Elevate annual, and $59,880 on Owner.com Flat Rate. Switching ChowNow from monthly to annual billing alone saves $1,200 to $2,400 per year across 5 locations and $2,400 to $4,800 per year across 10 locations.",
+        "Restaurants with internal engineering resources can also consider verified open-source ordering projects such as TastyIgniter (MIT license, 3,966 stars, active as of December 2026). Open-source code removes per-location SaaS subscriptions, though operators must budget cloud hosting, SSL and PCI-scoped payment integration, theme customization, and ongoing maintenance internally.",
+        "When phasing a rollout across single or multiple venues, tie every tier upgrade to measured repeat demand. A new takeout counter can start with GloriaFood's $0 core widget to test guest adoption before turning on Online Payments ($29/mo), Branded App ($49/mo), and Promo ($19/mo) one step at a time, capping monthly platform spend at $97. Operators evaluating ChowNow should weigh the step-up gaps explicitly: Grow adds $90/mo annual ($100/mo monthly) above Launch, and Elevate adds another $90/mo annual ($100/mo monthly) above Grow. Confirm with the vendor that incremental tier features justify $90 to $200 in extra monthly fixed cost per storefront before locking in an annual plan. Likewise, Owner.com buyers launching below $5,000/mo can start on Flexible to keep fixed overhead lower, then set a $5,000 monthly alert in their sales review so they switch to Flat Rate as soon as trailing volume sustains past the crossover."
+      ],
+      "bullets": [
+        "Check who covers card processing fees and delivery courier dispatch costs: a zero-commission software plan does not eliminate third-party payment processing or driver fees.",
+        "Measure incremental guest retention: direct ordering only saves margin when repeat guests actually re-order through your owned website or mobile app instead of returning to aggregators.",
+        "Audit contract exit terms and domain ownership: make sure menu data, customer email lists, and web domains remain under the restaurant's control.",
+        "Revisit pricing tiers quarterly: if a location started on Owner.com Flexible during launch, move to Flat Rate as soon as trailing sales cross $5,000 per month."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what exact monthly sales level does Owner.com Flat Rate beat Owner.com Flexible?",
+      "a": "They tie at exactly $5,000 per month in direct online orders. On Flexible ($249 + 5%), 5% of $5,000 equals $250, bringing the monthly total to $499. Below $5,000, Flexible costs less; above $5,000, Flat Rate saves $50 per month for every additional $1,000 in sales."
+    },
+    {
+      "q": "How many orders per month is that $5,000 Owner.com break-even threshold?",
+      "a": "At a $25 average ticket it is 200 orders per month (about 6.7 per day). At a $35 average ticket it is 143 orders per month (about 4.8 per day). At a $50 average ticket it drops to 100 orders per month (about 3.3 per day)."
+    },
+    {
+      "q": "How much does annual billing save on ChowNow?",
+      "a": "Compared with monthly billing, ChowNow annual billing saves $20/mo on Launch ($240/yr per location, 8.0%), $30/mo on Grow ($360/yr per location, 8.6%), and $40/mo on Elevate ($480/yr per location, 8.9%). Across 10 locations, annual billing saves $2,400 to $4,800 per year."
+    },
+    {
+      "q": "What is the maximum published monthly price for GloriaFood add-ons?",
+      "a": "GloriaFood's core ordering and reservations widget is $0/mo. Combining all three verified paid add-ons — Online Payments ($29/mo), Branded App ($49/mo), and Promo ($19/mo) — totals $97/mo per location before underlying payment processing fees."
+    },
+    {
+      "q": "Does commission-free direct ordering mean zero fees on every order?",
+      "a": "No. Commission-free refers only to the ordering platform software fee. Restaurants still typically pay credit card processing fees, applicable sales tax handling, and optional on-demand courier delivery fees if offering local delivery without in-house drivers."
+    },
+    {
+      "q": "Can a low-volume cafe break even against an illustrative 15% marketplace commission?",
+      "a": "Yes. At an illustrative 15% commission rate, GloriaFood Online Payments ($29/mo) breaks even at $193/mo in shifted orders, GloriaFood Full Stack ($97/mo) at $647/mo, ChowNow Launch annual ($229/mo) at $1,527/mo, and Owner.com Flat Rate ($499/mo) at $3,327/mo."
+    },
+    {
+      "q": "Are marketplace commission rates of 15% to 30% verified vendor quotes?",
+      "a": "No. The 15%, 20%, 25%, and 30% percentages are illustrative sensitivity scenarios used strictly for break-even math. Only the published Owner.com, ChowNow, and GloriaFood rate cards are verified from official vendor pages."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Owner.com Pricing (Verified 2026-12-25)",
+      "url": "https://www.owner.com/pricing"
+    },
+    {
+      "label": "ChowNow Pricing (Verified 2026-12-25)",
+      "url": "https://get.chownow.com/pricing/"
+    },
+    {
+      "label": "GloriaFood Pricing (Verified 2026-12-25)",
+      "url": "https://www.gloriafood.com/pricing"
+    },
+    {
+      "label": "TastyIgniter Open-Source Ordering (MIT, Verified 2026-12-25)",
+      "url": "https://tastyigniter.com"
+    }
+  ]
+}

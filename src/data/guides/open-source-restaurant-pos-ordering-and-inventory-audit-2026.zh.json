@@ -1,0 +1,254 @@
+{
+  "slug": "open-source-restaurant-pos-ordering-and-inventory-audit-2026",
+  "title": "开源餐厅收银、线上点单与后厨库存协议审核报告（2026）",
+  "subtitle": "完整列出 18 个已通过标准 SPDX 协议与在维护核查的开源仓库（合计 60,959 星标、0 归档），并单独记录 7 个未收入目录的排除仓库与实际部署注意事项。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅为餐饮软件定价与开源协议信息参考，不构成食品安全或 HACCP 认证、酒牌与营业许可意见、薪酬及小费抵扣税务合规证明，也不构成 PCI-DSS 支付安全合规签发。",
+  "sections": [
+    {
+      "heading": "审核范围：为什么部署开源餐饮系统前必须先核查 SPDX 协议",
+      "paragraphs": [
+        "开源餐饮软件虽然省去了按门店计收的商业订阅月费，但会带来两项商业报价单里看不到的风险：协议授权不清与仓库停止维护。Menu Motmot 在构建 2026 年 171 款在库平台目录时，对所有开源候选项目设置了两条硬条件：仓库协议必须能被自动化识别为唯一清晰的标准 SPDX 协议标识，且仓库未处于归档状态。",
+        "截至 2026 年 12 月 25 日，共有 18 个仓库通过这两项核查，合计 60,959 个 GitHub 星标，其中 0 个归档仓库。另外 7 个知名度很高的项目合计拥有 109,493 个星标（包括 odoo/odoo、medusajs/medusa、TandoorRecipes/recipes 与 opensourcepos/opensourcepos 等），因未能通过自动 SPDX 协议识别或已处于归档状态，被明确排除在 Menu Motmot 主目录之外。本文只在排除审核表中完整记录这 7 个项目，帮助技术团队明白不能单凭星标数量直接用于正式营业。",
+        "从最近提交时间看，18 个在库仓库整体维持较高活跃度，但各业务分类分布很不均衡。18 个仓库中有 11 个在 2026 年 12 月有新提交，4 个最后提交在 2026 年 2 月至 11 月之间，另有 3 个停留在 2025 年。后厨库存（4 个仓库、33,280 星标）与桌位订位（2 个仓库、19,268 星标）合计占总星标的 86.2%，而专业餐厅收银（7 个仓库、3,241 星标）和厨显系统（2 个仓库、404 星标）的社区规模明显偏小。"
+      ],
+      "bullets": [
+        "宽松协议（MIT 与 Apache-2.0）：共 9 个在库仓库、24,184 星标（占 39.7%）。说明：18 个在库仓库中没有使用 BSD 协议的项目。",
+        "强传染与网络传染协议（AGPL-3.0、GPL-3.0 与 OSL-3.0）：共 8 个在库仓库、35,825 星标（占 58.8%）。",
+        "文件级弱传染协议（EPL-1.0）：共 1 个在库仓库、950 星标（占 1.6%）。",
+        "提交活跃度分布：2026 年 12 月更新 11 个，2026 年更早更新 4 个，停留在 2025 年 3 个，归档仓库 0 个。"
+      ]
+    },
+    {
+      "heading": "全部 18 个通过标准 SPDX 核查的在库开源仓库",
+      "paragraphs": [
+        "下表按 GitHub 星标数量从高到低，完整列出 Menu Motmot 于 2026 年 12 月 25 日核实保留的全部 18 个开源仓库，包括仓库全名、所属分类、精确星标数、SPDX 协议以及最近推送日期，总计 60,959 星标。",
+        "在选型前，请先看清软件原本的业务侧重，避免望文生义。排名第一的 Qloapps/QloApps（14,702 星标）虽归类于 table-reservations，但其起点偏向酒店及场地预订，并不等同于正餐大厅翻台排座图；alextselegidis/easyappointments（4,566 星标）属于通用预约工具，常被餐饮团队借用于包间或品鉴会预约；mealie-recipes/mealie（14,266 星标）强项在菜谱整理与厨房资料管理，而非供应商发票识别。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "所属分类",
+          "星标数",
+          "SPDX 协议",
+          "最近推送日期"
+        ],
+        "rows": [
+          ["Qloapps/QloApps", "table-reservations", "14,702", "OSL-3.0", "2026-12-15"],
+          ["mealie-recipes/mealie", "boh-inventory", "14,266", "AGPL-3.0", "2026-12-25"],
+          ["grocy/grocy", "boh-inventory", "9,808", "MIT", "2026-12-20"],
+          ["inventree/InvenTree", "boh-inventory", "8,256", "MIT", "2026-12-25"],
+          ["alextselegidis/easyappointments", "table-reservations", "4,566", "GPL-3.0", "2026-12-21"],
+          ["tastyigniter/TastyIgniter", "online-ordering", "3,966", "MIT", "2026-12-23"],
+          ["Blair2004/NexoPOS", "restaurant-pos", "1,324", "GPL-3.0", "2026-12-22"],
+          ["openboxes/openboxes", "boh-inventory", "950", "EPL-1.0", "2026-12-23"],
+          ["pizzaql/pizzaql", "online-ordering", "716", "MIT", "2026-03-21"],
+          ["evan361425/flutter-pos-system", "restaurant-pos", "642", "Apache-2.0", "2026-11-16"],
+          ["ury-erp/ury", "restaurant-pos", "449", "AGPL-3.0", "2026-12-24"],
+          ["Raktim94/orderrestro", "restaurant-pos", "362", "AGPL-3.0", "2026-12-24"],
+          ["harismuneer/Restaurant-Management-System", "kitchen-display", "354", "MIT", "2025-01-30"],
+          ["FreeOpenSourcePOS/FloCafe", "restaurant-pos", "252", "MIT", "2026-12-25"],
+          ["ury-erp/pos", "restaurant-pos", "106", "AGPL-3.0", "2026-07-15"],
+          ["faizaldevs/RestoPOS", "restaurant-pos", "106", "MIT", "2025-03-10"],
+          ["jairiidriss/restaurant-website-php-mysql", "online-ordering", "84", "MIT", "2026-02-20"],
+          ["ury-erp/mosaic", "kitchen-display", "50", "AGPL-3.0", "2025-11-04"]
+        ]
+      }
+    },
+    {
+      "heading": "协议分布与自建部署差异：MIT / Apache-2.0 / BSD 对比传染型协议",
+      "paragraphs": [
+        "对于外包开发团队、连锁餐饮总部或软件创业团队而言，弄清修改代码并向外部顾客、加盟商提供网页访问时是否必须公开源码，比单纯比较星标数更重要。虽然 18 个在库项目中有 8 个采用 MIT、1 个采用 Apache-2.0，但按星标占比计算，强传染与网络传染协议仍占大多数（58.8%）。",
+        "宽松协议包括 MIT、Apache-2.0 与 BSD（特别说明：本次 18 个在库项目中没有任何项目采用 BSD 协议，此处仅作常见协议对照）。采用 MIT 的项目（grocy、InvenTree、TastyIgniter、pizzaql、FloCafe、harismuneer/Restaurant-Management-System、RestoPOS 与 jairiidriss/restaurant-website-php-mysql）只要保留原作者版权声明和许可文本，就允许二次修改、接入私有会员或计费功能，并面向加盟门店提供在线服务而无需公开自定义代码。Apache-2.0（evan361425/flutter-pos-system）在此基础上增加明确专利授权，并要求在再分发时保留版权与 NOTICE 说明文件。",
+        "相反，传染型协议在代码分发或网络提供服务时附带明确义务。GPL-3.0（easyappointments、NexoPOS）要求在对外分发修改后的安装包或软件副本时，一并按 GPL-3.0 提供对应源码；仅在内部服务器自用不对外分发通常与对外分发不同。AGPL-3.0（mealie、ury、orderrestro、ury-erp/pos、ury-mosaic）和 OSL-3.0（QloApps）进一步涵盖网络服务情形：只要修改代码并允许外部顾客、加盟商或付费租户通过网络访问使用，就必须按原协议提供修改后的完整源码。EPL-1.0（openboxes）属于弱传染协议，对原协议覆盖的文件要求继续保持 EPL-1.0 开源，但允许独立编写的商业扩充模块保持闭源。若准备基于任何仓库做对外商业化发行，请先由专业法务审核具体条款。（*下表星标占比保留一位小数，因四舍五入合计为 100.1%。）"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 协议类型",
+          "在库仓库数",
+          "合计星标",
+          "占 60,959 星标比例*",
+          "自建托管与二次修改核心注意事项"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "8",
+            "23,542",
+            "38.6%",
+            "宽松协议；保留版权声明即可私有修改并对外提供在线服务"
+          ],
+          [
+            "AGPL-3.0",
+            "5",
+            "15,233",
+            "25.0%",
+            "网络传染协议；修改后通过网络对外提供服务须公开对应源码"
+          ],
+          [
+            "OSL-3.0",
+            "1",
+            "14,702",
+            "24.1%",
+            "网络传染协议；对外提供网络访问时会触发源码公开义务"
+          ],
+          [
+            "GPL-3.0",
+            "2",
+            "5,890",
+            "9.7%",
+            "强传染协议；对外分发修改版程序或副本时须按 GPL-3.0 开源"
+          ],
+          [
+            "EPL-1.0",
+            "1",
+            "950",
+            "1.6%",
+            "弱传染协议；改动原 EPL 模块须保持 EPL-1.0，独立模块可闭源"
+          ],
+          [
+            "Apache-2.0",
+            "1",
+            "642",
+            "1.1%",
+            "宽松协议并含专利授权；再分发时须保留许可文本与 NOTICE 文件"
+          ],
+          [
+            "BSD（仅作对照）",
+            "0",
+            "0",
+            "0.0%",
+            "性质接近 MIT/Apache-2.0；本次 18 个在库项目中无 BSD 仓库"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7 个被排除在主目录之外的仓库审核表",
+      "paragraphs": [
+        "下面 7 个仓库全部未纳入 Menu Motmot 主目录，合计 109,493 星标。这里逐一列出精确星标、排除原因与最近提交日期，仅用于说明为什么高星标仓库也会被严格排除，方便工程团队自行查证。",
+        "其中 5 个项目在自动化 SPDX 检测中返回 license=NOASSERTION：odoo/odoo（56,678 星标）、medusajs/medusa（37,886 星标）、TandoorRecipes/recipes（8,791 星标）、opensourcepos/opensourcepos（4,568 星标）与 floreantpos/floreantpos（20 星标）。NOASSERTION 不一定说明项目没有授权文件或绝对不能使用，而是说明仓库采用了双授权、社区版与企业版拆分、自定义附加条款或混合文件结构，无法简单归入单一标准 SPDX 标识。ChromisPos/ChromisPOS（24 星标）返回 license=NONE，表示未检测到任何授权许可，直接复制或商用面临明显版权风险。partkeepr/PartKeepr（1,526 星标）标记为 archived=true，自 2023 年 5 月 30 日后不再推送更新，因停止维护而被排除。"
+      ],
+      "table": {
+        "headers": [
+          "已排除仓库",
+          "星标数",
+          "排除原因",
+          "最近推送日期",
+          "实际风险说明（未纳入目录）"
+        ],
+        "rows": [
+          [
+            "odoo/odoo",
+            "56,678",
+            "license=NOASSERTION",
+            "2026-12-25",
+            "混合或双授权结构导致无法标记单一标准 SPDX，须人工核查授权边界"
+          ],
+          [
+            "medusajs/medusa",
+            "37,886",
+            "license=NOASSERTION",
+            "2026-12-25",
+            "自动化检测未得出单一标准 SPDX，须直接查阅原始许可文件"
+          ],
+          [
+            "TandoorRecipes/recipes",
+            "8,791",
+            "license=NOASSERTION",
+            "2026-12-24",
+            "自动协议判定不明确，商业托管前需人工复核授权条款"
+          ],
+          [
+            "opensourcepos/opensourcepos",
+            "4,568",
+            "license=NOASSERTION",
+            "2026-12-24",
+            "无法通过自动 SPDX 核验，须手动核对署名与条款变更"
+          ],
+          [
+            "partkeepr/PartKeepr",
+            "1,526",
+            "archived=true",
+            "2023-05-30",
+            "仓库已归档且自 2023 年 5 月后无更新，存在安全补丁停更风险"
+          ],
+          [
+            "ChromisPos/ChromisPOS",
+            "24",
+            "license=NONE",
+            "2025-08-01",
+            "未检测到开源授权许可，复制、修改与对外提供服务存在版权风险"
+          ],
+          [
+            "floreantpos/floreantpos",
+            "20",
+            "license=NOASSERTION",
+            "2026-12-02",
+            "自动检测未能确认标准协议，星标规模偏小且条款待核验"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "各分类活跃度与自建部署真实成本提醒",
+      "paragraphs": [
+        "开源许可费为 0，并不等于上线总成本为 0。餐饮门店自建线上点单、收银或后厨库存系统时，仍需承担云服务器租赁、数据库自动备份、安全证书续期、系统更新以及打印驱动和扫码硬件调试等持续投入。遇到银行卡刷卡与支付安全范围（PCI-DSS）时，建议优先接入持牌支付机构提供的认证刷卡机具，不要自行编写银行卡数据处理代码。",
+        "另外，选型时须关注各分类的平均项目规模与更新频率。后厨库存平均每个仓库 8,320 星标，桌位订位平均 9,634 星标，而餐厅收银平均仅 463 星标，厨显分类平均只有 202 星标。harismuneer/Restaurant-Management-System（2025-01-30）、faizaldevs/RestoPOS（2025-03-10）和 ury-erp/mosaic（2025-11-04）三个小体量项目自 2025 年以来尚未看到新推送，更适合当作学习原型或内部参考，除非团队准备自己接手长期维护。"
+      ],
+      "bullets": [
+        "boh-inventory（后厨库存）：4 个仓库、33,280 星标（占 54.6%），包含 mealie、grocy、InvenTree 与 openboxes，全部在 2026 年 12 月有更新。",
+        "table-reservations（桌位订位）：2 个仓库、19,268 星标（占 31.6%），包含 QloApps 与 easyappointments，全部在 2026 年 12 月有更新。",
+        "online-ordering（线上点单）：3 个仓库、4,766 星标（占 7.8%），包含 TastyIgniter（2026-12）、pizzaql（2026-03）与 jairiidriss/restaurant-website-php-mysql（2026-02）。",
+        "restaurant-pos（餐厅收银）：7 个仓库、3,241 星标（占 5.3%），NexoPOS、ury、orderrestro、FloCafe 在 2026 年 12 月更新；flutter-pos-system 在 2026 年 11 月更新；ury-erp/pos 在 2026 年 7 月更新；RestoPOS 停留在 2025 年 3 月。",
+        "kitchen-display（厨显系统）：2 个仓库、404 星标（占 0.7%），harismuneer/Restaurant-Management-System（2025-01）与 ury-erp/mosaic（2025-11）均在 2025 年更新。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么 odoo/odoo 和 opensourcepos/opensourcepos 星标很高，却没有收录进 Menu Motmot 主目录？",
+      "a": "截至 2026 年 12 月 25 日，这两个仓库在自动化 SPDX 检测中均返回 license=NOASSERTION。Menu Motmot 对主目录中的开源项目实行唯一标准 SPDX 准入规则，因此未收录 NOASSERTION 项目。有兴趣的团队应由法务直接阅读原始许可文件与版本边界。"
+    },
+    {
+      "q": "MIT、Apache-2.0 与 AGPL-3.0、OSL-3.0 对连锁餐饮或开发服务商有什么实际区别？",
+      "a": "如果基于 MIT 或 Apache-2.0 项目（如 TastyIgniter、grocy、InvenTree 或 flutter-pos-system）做私有修改并向加盟商或客户托管提供服务，通常无需公开自定义源码。但若使用 AGPL-3.0（如 mealie、ury）或 OSL-3.0（QloApps），修改代码后通过网络提供给外部用户使用，就必须按原协议提供修改后的对应源码。"
+    },
+    {
+      "q": "18 个在库已核实开源项目中，有没有使用 BSD 协议的仓库？",
+      "a": "没有。虽然 BSD 常与 MIT、Apache-2.0 一起归入宽松协议，但本次 2026 年审核通过的 18 个项目中，BSD 协议仓库为 0 个；宽松协议项目由 8 个 MIT 仓库和 1 个 Apache-2.0 仓库组成。"
+    },
+    {
+      "q": "哪些在库开源仓库在 2026 年 12 月有最新代码更新？",
+      "a": "共 11 个仓库在 2026 年 12 月有推送：mealie、InvenTree 与 FloCafe（2026-12-25）；ury 与 orderrestro（2026-12-24）；TastyIgniter 与 openboxes（2026-12-23）；NexoPOS（2026-12-22）；easyappointments（2026-12-21）；grocy（2026-12-20）；以及 QloApps（2026-12-15）。"
+    },
+    {
+      "q": "自建开源餐厅收银系统能否自动满足 PCI-DSS 安全或食品安全认证要求？",
+      "a": "不能。开源协议只免除了按店收取的软件许可费，既不会消除服务器运维与备份费用，也不构成 PCI-DSS 支付安全签发、食品安全或 HACCP 认证、酒牌许可意见或薪酬小费税务合规证明。涉及银行卡收单请务必使用经过认证的刷卡终端与正规支付通道。"
+    },
+    {
+      "q": "遇到像 ChromisPos/ChromisPOS 这样标记为 license=NONE 的仓库，可以直接用于商用二次开发吗？",
+      "a": "不建议。缺少有效授权许可意味着默认受版权法保护，擅自复制、修改或对外部署都会产生法律风险。因此 ChromisPos/ChromisPOS（24 星标、license=NONE）与已归档的 partkeepr/PartKeepr（1,526 星标、archived=true）均被排除在 Menu Motmot 主目录之外。"
+    }
+  ],
+  "sources": [
+    { "label": "QloApps 官方网站", "url": "https://qloapps.com" },
+    { "label": "Mealie 官方网站", "url": "https://mealie.io" },
+    { "label": "Grocy 官方网站", "url": "https://grocy.info" },
+    { "label": "InvenTree 官方网站", "url": "https://inventree.org" },
+    { "label": "Easy!Appointments 官方网站", "url": "https://easyappointments.org" },
+    { "label": "TastyIgniter 官方网站", "url": "https://tastyigniter.com" },
+    { "label": "NexoPOS 官方网站", "url": "https://my.nexopos.com" },
+    { "label": "OpenBoxes 官方网站", "url": "https://openboxes.com" },
+    { "label": "pizzaql GitHub 仓库", "url": "https://github.com/pizzaql/pizzaql" },
+    { "label": "flutter-pos-system GitHub 仓库", "url": "https://github.com/evan361425/flutter-pos-system" },
+    { "label": "URY 官方网站", "url": "https://ury.app" },
+    { "label": "orderrestro GitHub 仓库", "url": "https://github.com/Raktim94/orderrestro" },
+    { "label": "Restaurant-Management-System GitHub 仓库", "url": "https://github.com/harismuneer/Restaurant-Management-System" },
+    { "label": "FloCafe GitHub 仓库", "url": "https://github.com/FreeOpenSourcePOS/FloCafe" },
+    { "label": "ury-erp/pos GitHub 仓库", "url": "https://github.com/ury-erp/pos" },
+    { "label": "RestoPOS GitHub 仓库", "url": "https://github.com/faizaldevs/RestoPOS" },
+    { "label": "restaurant-website-php-mysql GitHub 仓库", "url": "https://github.com/jairiidriss/restaurant-website-php-mysql" },
+    { "label": "ury-erp/mosaic GitHub 仓库", "url": "https://github.com/ury-erp/mosaic" }
+  ]
+}

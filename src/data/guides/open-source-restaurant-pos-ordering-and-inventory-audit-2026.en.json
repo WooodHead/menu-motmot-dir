@@ -1,0 +1,254 @@
+{
+  "slug": "open-source-restaurant-pos-ordering-and-inventory-audit-2026",
+  "title": "Open-Source Restaurant POS, Ordering, and Inventory License Audit (2026)",
+  "subtitle": "Complete SPDX license and maintenance review of all 18 verified active repositories (60,959 stars, 0 archived) plus 7 excluded repositories kept out of the Menu Motmot catalog.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational restaurant software pricing reference only; does not constitute food-safety/HACCP certification, liquor-licensing advice, payroll/tip-credit tax compliance, or PCI-DSS compliance sign-off.",
+  "sections": [
+    {
+      "heading": "Audit Scope and Why SPDX Verification Comes Before Deployment",
+      "paragraphs": [
+        "Open-source restaurant software removes recurring per-location license fees, yet it introduces two risks that rarely appear on SaaS pricing pages: ambiguous licensing and abandoned maintenance. When Menu Motmot audited candidate GitHub projects for the 2026 directory of 171 active restaurant platforms, every open-source candidate had to pass two strict gates: an unambiguous clean SPDX license identifier recognized automatically from the repository license file, and non-archived maintenance status.",
+        "Exactly 18 repositories passed both checks, representing 60,959 combined GitHub stars and 0 archived repositories as of December 25, 2026. Seven widely known repositories totaling 109,493 stars—including odoo/odoo, medusajs/medusa, TandoorRecipes/recipes, and opensourcepos/opensourcepos—failed the automated SPDX or archive gate and were intentionally excluded from the Menu Motmot catalog. Those seven repositories appear strictly inside the exclusion audit table in this guide so engineering teams understand why star counts alone never qualify a project for production shortlists.",
+        "Maintenance recency across the 18 surviving repositories is strong overall, though uneven by category. Eleven of the 18 repositories pushed commits in December 2026 alone, four last pushed earlier in 2026 (between February and November), and three last pushed during 2025. Back-of-house inventory (33,280 stars across 4 repositories) and table reservations (19,268 stars across 2 repositories) account for 86.2% of surviving stars, while dedicated restaurant POS (3,241 stars across 7 repositories) and kitchen display tools (404 stars across 2 repositories) carry far smaller contributor communities."
+      ],
+      "bullets": [
+        "Permissive licenses (MIT and Apache-2.0): 9 of 18 surviving repos, 24,184 stars (39.7%). Note: 0 surviving repositories use a BSD license.",
+        "Strong and network copyleft (AGPL-3.0, GPL-3.0, and OSL-3.0): 8 of 18 surviving repos, 35,825 stars (58.8%).",
+        "Weak file-level copyleft (EPL-1.0): 1 of 18 surviving repos, 950 stars (1.6%).",
+        "Activity split: 11 repos pushed in December 2026, 4 repos pushed earlier in 2026, and 3 repos last pushed in 2025 (0 archived)."
+      ]
+    },
+    {
+      "heading": "All 18 Verified Clean-SPDX Active Repositories",
+      "paragraphs": [
+        "The table below lists every surviving open-source repository included in Menu Motmot as of December 25, 2026, sorted by GitHub star count. Star totals, SPDX identifiers, last push dates, and category assignments match our verified audit snapshot verbatim. Together, these 18 repositories sum to exactly 60,959 stars.",
+        "Pay close attention to the category label before adopting a tool. Qloapps/QloApps leads the table at 14,702 stars under table-reservations, while its origin lies in hospitality booking rather than single-room dining-room floor charts; likewise, alextselegidis/easyappointments (4,566 stars) serves general appointment scheduling that operators adapt for private tastings or table slots, and mealie-recipes/mealie (14,266 stars) focuses heavily on recipe management rather than distributor invoice capture."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Category",
+          "Stars",
+          "SPDX License",
+          "Last Push Date"
+        ],
+        "rows": [
+          ["Qloapps/QloApps", "table-reservations", "14,702", "OSL-3.0", "2026-12-15"],
+          ["mealie-recipes/mealie", "boh-inventory", "14,266", "AGPL-3.0", "2026-12-25"],
+          ["grocy/grocy", "boh-inventory", "9,808", "MIT", "2026-12-20"],
+          ["inventree/InvenTree", "boh-inventory", "8,256", "MIT", "2026-12-25"],
+          ["alextselegidis/easyappointments", "table-reservations", "4,566", "GPL-3.0", "2026-12-21"],
+          ["tastyigniter/TastyIgniter", "online-ordering", "3,966", "MIT", "2026-12-23"],
+          ["Blair2004/NexoPOS", "restaurant-pos", "1,324", "GPL-3.0", "2026-12-22"],
+          ["openboxes/openboxes", "boh-inventory", "950", "EPL-1.0", "2026-12-23"],
+          ["pizzaql/pizzaql", "online-ordering", "716", "MIT", "2026-03-21"],
+          ["evan361425/flutter-pos-system", "restaurant-pos", "642", "Apache-2.0", "2026-11-16"],
+          ["ury-erp/ury", "restaurant-pos", "449", "AGPL-3.0", "2026-12-24"],
+          ["Raktim94/orderrestro", "restaurant-pos", "362", "AGPL-3.0", "2026-12-24"],
+          ["harismuneer/Restaurant-Management-System", "kitchen-display", "354", "MIT", "2025-01-30"],
+          ["FreeOpenSourcePOS/FloCafe", "restaurant-pos", "252", "MIT", "2026-12-25"],
+          ["ury-erp/pos", "restaurant-pos", "106", "AGPL-3.0", "2026-07-15"],
+          ["faizaldevs/RestoPOS", "restaurant-pos", "106", "MIT", "2025-03-10"],
+          ["jairiidriss/restaurant-website-php-mysql", "online-ordering", "84", "MIT", "2026-02-20"],
+          ["ury-erp/mosaic", "kitchen-display", "50", "AGPL-3.0", "2025-11-04"]
+        ]
+      }
+    },
+    {
+      "heading": "License Distribution: MIT, Apache-2.0, and BSD vs. Copyleft Licenses",
+      "paragraphs": [
+        "Understanding practical hosting obligations matters most when an agency, multi-unit restaurant group, or software startup modifies open-source code and exposes it to customers or franchise partners over the web. Notice that although 8 of the 18 surviving repositories use MIT and 1 uses Apache-2.0, strong and network copyleft licenses account for the majority of total stars (58.8%).",
+        "Permissive licenses—MIT, Apache-2.0, and BSD (note that 0 of the 18 surviving Menu Motmot repositories use a BSD license, though BSD carries similar commercial flexibility)—let you modify code, integrate proprietary billing or loyalty plugins, and run a hosted service for franchisees without releasing your custom modifications. Apache-2.0 (evan361425/flutter-pos-system) adds an explicit patent grant and requires preserving notice headers alongside attribution. MIT (grocy, InvenTree, TastyIgniter, pizzaql, FloCafe, harismuneer/Restaurant-Management-System, RestoPOS, and jairiidriss/restaurant-website-php-mysql) only requires keeping copyright and permission notices intact.",
+        "By contrast, copyleft licenses carry meaningful obligations once you distribute binaries or expose modified web applications. GPL-3.0 (easyappointments, NexoPOS) requires releasing complete corresponding source code when distributing modified copies, though pure internal self-hosting over a network generally differs from redistribution. AGPL-3.0 (mealie, ury, orderrestro, ury-erp/pos, ury-mosaic) and OSL-3.0 (QloApps) close that network gap: if you modify the software and allow outside guests, franchisees, or SaaS customers to interact with it over a network, you must make the modified source available under the same license. EPL-1.0 (openboxes) operates as a weak copyleft license focused on covered Java/module files, requiring modified EPL-licensed modules to stay under EPL-1.0 while allowing separate, cleanly decoupled commercial add-ons. Legal counsel—not an automated directory—should confirm obligations before shipping a derivative commercial product. (*Percentages in the table below are rounded to one decimal place and sum to 100.1% due to rounding.)"
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Surviving Repos",
+          "Combined Stars",
+          "Share of 60,959 Stars*",
+          "Key Self-Hosting & Modification Caveat"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "8",
+            "23,542",
+            "38.6%",
+            "Permissive; private forks and hosted franchise SaaS allowed with copyright notice kept"
+          ],
+          [
+            "AGPL-3.0",
+            "5",
+            "15,233",
+            "25.0%",
+            "Network copyleft; modified code accessed over a network must be shared under AGPL-3.0"
+          ],
+          [
+            "OSL-3.0",
+            "1",
+            "14,702",
+            "24.1%",
+            "Network copyleft; external network use triggers source-code availability rules"
+          ],
+          [
+            "GPL-3.0",
+            "2",
+            "5,890",
+            "9.7%",
+            "Strong copyleft; distributing modified binaries/packages requires releasing source under GPL-3.0"
+          ],
+          [
+            "EPL-1.0",
+            "1",
+            "950",
+            "1.6%",
+            "Weak copyleft; changes to EPL-covered files stay EPL-1.0; separate modules can stay private"
+          ],
+          [
+            "Apache-2.0",
+            "1",
+            "642",
+            "1.1%",
+            "Permissive plus patent grant; keep license and NOTICE attributions in redistributions"
+          ],
+          [
+            "BSD (reference only)",
+            "0",
+            "0",
+            "0.0%",
+            "Permissive like MIT/Apache-2.0; none of the 18 surviving catalog repos use BSD"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Why 7 Prominent Repositories Were Excluded from the Catalog",
+      "paragraphs": [
+        "Every exclusion below is strictly deliberate and documented for engineering transparency. None of these seven repositories appear as catalog entries in Menu Motmot; they are cited here solely so operators searching GitHub for high-star hospitality tools understand why automated license auditing rejected them.",
+        "Five excluded repositories—odoo/odoo (56,678 stars), medusajs/medusa (37,886 stars), TandoorRecipes/recipes (8,791 stars), opensourcepos/opensourcepos (4,568 stars), and floreantpos/floreantpos (20 stars)—returned license=NOASSERTION from automated SPDX detection. NOASSERTION does not necessarily mean a repository lacks a license file or cannot be legally used; rather, it means the repository uses custom clauses, dual-licensing splits (such as community vs. enterprise editions), modified templates, or mixed files that automated tooling cannot reduce to a single clean SPDX identifier. ChromisPos/ChromisPOS (24 stars) returned license=NONE, meaning no license grant was detected at all, creating high legal ambiguity for forks or commercial deployment. Finally, partkeepr/PartKeepr (1,526 stars) carries archived=true with no push since May 30, 2023, ruling it out on maintenance risk regardless of license."
+      ],
+      "table": {
+        "headers": [
+          "Excluded Repository",
+          "Stars",
+          "Audit Exclusion Reason",
+          "Last Push Date",
+          "Practical Risk Note (Excluded from Catalog)"
+        ],
+        "rows": [
+          [
+            "odoo/odoo",
+            "56,678",
+            "license=NOASSERTION",
+            "2026-12-25",
+            "Mixed/dual license structure prevents clean single-SPDX tagging; verify manually before deployment"
+          ],
+          [
+            "medusajs/medusa",
+            "37,886",
+            "license=NOASSERTION",
+            "2026-12-25",
+            "Custom/non-standard automated SPDX detection; requires direct license-file review"
+          ],
+          [
+            "TandoorRecipes/recipes",
+            "8,791",
+            "license=NOASSERTION",
+            "2026-12-24",
+            "Ambiguous automated SPDX classification; review source license terms before commercial hosting"
+          ],
+          [
+            "opensourcepos/opensourcepos",
+            "4,568",
+            "license=NOASSERTION",
+            "2026-12-24",
+            "Cannot be verified cleanly via SPDX automation; verify attribution and clause updates manually"
+          ],
+          [
+            "partkeepr/PartKeepr",
+            "1,526",
+            "archived=true",
+            "2023-05-30",
+            "Repository archived and unmaintained since May 2023; security-patch risk"
+          ],
+          [
+            "ChromisPos/ChromisPOS",
+            "24",
+            "license=NONE",
+            "2025-08-01",
+            "No detected license file; copying, modifying, or hosting carries copyright risk"
+          ],
+          [
+            "floreantpos/floreantpos",
+            "20",
+            "license=NOASSERTION",
+            "2026-12-02",
+            "Automated SPDX could not assert a clean license; low star base and unverified terms"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Category Breakdown, Maintenance Signals, and Real Hosting Costs",
+      "paragraphs": [
+        "Even when software carries a $0 license fee, self-hosting a restaurant POS, ordering site, or inventory tool is never free in operational terms. Expect recurring server hosting, automated database backups, TLS certificates, monitoring, upgrade patching, and developer time whenever a kitchen printer driver or payment terminal SDK updates. Because card payments require strict isolation and vendor-supported payment terminals, most small operators pair open-source ordering or back-of-house software with commercially supported card processors rather than writing custom payment flows.",
+        "Also watch repository size and bus factor before choosing a POS or KDS project. In the table below, notice that boh-inventory averages 8,320 stars per repository and table-reservations averages 9,634 stars per repository, whereas restaurant-pos averages 463 stars and kitchen-display averages just 202 stars. Three smaller repositories—harismuneer/Restaurant-Management-System (2025-01-30), faizaldevs/RestoPOS (2025-03-10), and ury-erp/mosaic (2025-11-04)—have not seen a commit push since 2025, making them better suited as internal reference codebases or pilot prototypes unless your engineering team plans to maintain its own fork."
+      ],
+      "bullets": [
+        "boh-inventory: 4 repos, 33,280 stars (54.6% of total) — mealie, grocy, InvenTree, openboxes. All 4 pushed in December 2026.",
+        "table-reservations: 2 repos, 19,268 stars (31.6% of total) — QloApps, easyappointments. Both pushed in December 2026.",
+        "online-ordering: 3 repos, 4,766 stars (7.8% of total) — TastyIgniter (Dec 2026), pizzaql (Mar 2026), jairiidriss/restaurant-website-php-mysql (Feb 2026).",
+        "restaurant-pos: 7 repos, 3,241 stars (5.3% of total) — NexoPOS, ury, orderrestro, FloCafe (Dec 2026); flutter-pos-system (Nov 2026); ury-erp/pos (Jul 2026); RestoPOS (Mar 2025).",
+        "kitchen-display: 2 repos, 404 stars (0.7% of total) — harismuneer/Restaurant-Management-System (Jan 2025) and ury-erp/mosaic (Nov 2025)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why are odoo/odoo and opensourcepos/opensourcepos missing from the main Menu Motmot catalog despite high star counts?",
+      "a": "Both repositories returned license=NOASSERTION under automated SPDX checks as of December 25, 2026. Menu Motmot enforces a strict clean-SPDX gate before listing any open-source repository in the main directory, so teams interested in NOASSERTION projects must inspect the exact license files and edition boundaries directly with legal counsel."
+    },
+    {
+      "q": "What is the practical difference between MIT/Apache-2.0 and AGPL-3.0/OSL-3.0 for restaurant groups?",
+      "a": "If a restaurant group or agency customizes an MIT or Apache-2.0 repository (such as TastyIgniter, grocy, InvenTree, or flutter-pos-system) and hosts it privately for clients or franchisees, it generally does not have to publish its custom source code. Under AGPL-3.0 (such as mealie or ury) or OSL-3.0 (QloApps), modifying the software and letting external users interact with it over a network requires sharing the modified source under the same license."
+    },
+    {
+      "q": "Are any BSD-licensed repositories included among the 18 verified projects?",
+      "a": "No. While BSD licenses are commonly grouped alongside MIT and Apache-2.0 as permissive open-source licenses, 0 of the 18 surviving clean-SPDX repositories in this 2026 audit use a BSD license. Permissive representation consists of 8 MIT repositories and 1 Apache-2.0 repository."
+    },
+    {
+      "q": "Which surviving open-source repositories saw the most recent maintenance in December 2026?",
+      "a": "Eleven of the 18 verified repositories pushed commits in December 2026: mealie, InvenTree, and FloCafe (2026-12-25); ury and orderrestro (2026-12-24); TastyIgniter and openboxes (2026-12-23); NexoPOS (2026-12-22); easyappointments (2026-12-21); grocy (2026-12-20); and QloApps (2026-12-15)."
+    },
+    {
+      "q": "Does self-hosting open-source POS software guarantee PCI-DSS compliance or lower total cost?",
+      "a": "No. Open-source licenses remove per-location vendor license fees only; they do not eliminate hosting, backup, patching, or support costs, and they provide zero PCI-DSS compliance sign-off, food-safety/HACCP certification, liquor-licensing advice, or payroll/tip-credit tax compliance. Always isolate card processing using certified payment terminals and professional compliance guidance."
+    },
+    {
+      "q": "Can a repository with license=NONE like ChromisPos/ChromisPOS be forked safely for a commercial restaurant chain?",
+      "a": "No—without a valid license grant, default copyright law applies, meaning copying, modifying, or hosting the code carries legal exposure. That is why ChromisPos/ChromisPOS (24 stars, license=NONE) is excluded from the Menu Motmot catalog alongside archived partkeepr/PartKeepr (1,526 stars, archived=true)."
+    }
+  ],
+  "sources": [
+    { "label": "QloApps Official Site", "url": "https://qloapps.com" },
+    { "label": "Mealie Official Site", "url": "https://mealie.io" },
+    { "label": "Grocy Official Site", "url": "https://grocy.info" },
+    { "label": "InvenTree Official Site", "url": "https://inventree.org" },
+    { "label": "Easy!Appointments Official Site", "url": "https://easyappointments.org" },
+    { "label": "TastyIgniter Official Site", "url": "https://tastyigniter.com" },
+    { "label": "NexoPOS Official Site", "url": "https://my.nexopos.com" },
+    { "label": "OpenBoxes Official Site", "url": "https://openboxes.com" },
+    { "label": "pizzaql GitHub Repository", "url": "https://github.com/pizzaql/pizzaql" },
+    { "label": "flutter-pos-system GitHub Repository", "url": "https://github.com/evan361425/flutter-pos-system" },
+    { "label": "URY Official Site", "url": "https://ury.app" },
+    { "label": "orderrestro GitHub Repository", "url": "https://github.com/Raktim94/orderrestro" },
+    { "label": "Restaurant-Management-System GitHub Repository", "url": "https://github.com/harismuneer/Restaurant-Management-System" },
+    { "label": "FloCafe GitHub Repository", "url": "https://github.com/FreeOpenSourcePOS/FloCafe" },
+    { "label": "ury-erp/pos GitHub Repository", "url": "https://github.com/ury-erp/pos" },
+    { "label": "RestoPOS GitHub Repository", "url": "https://github.com/faizaldevs/RestoPOS" },
+    { "label": "restaurant-website-php-mysql GitHub Repository", "url": "https://github.com/jairiidriss/restaurant-website-php-mysql" },
+    { "label": "ury-erp/mosaic GitHub Repository", "url": "https://github.com/ury-erp/mosaic" }
+  ]
+}

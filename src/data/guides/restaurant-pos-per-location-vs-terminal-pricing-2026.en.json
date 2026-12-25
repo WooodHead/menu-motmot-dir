@@ -1,0 +1,387 @@
+{
+  "slug": "restaurant-pos-per-location-vs-terminal-pricing-2026",
+  "title": "Restaurant POS Pricing 2026: Per-Location vs Per-Terminal Cost Math",
+  "subtitle": "How to compare verified 2026 USD cloud POS plans from Square for Restaurants, Lightspeed Restaurant, KORONA POS, Poster POS, and Loyverse across 1, 2, 5, and 10 locations.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational restaurant software pricing reference only; does not constitute food-safety/HACCP certification, liquor-licensing advice, payroll/tip-credit tax compliance, or PCI-DSS compliance sign-off.",
+  "sections": [
+    {
+      "heading": "Why Headline POS Prices Mislead Restaurant Buyers",
+      "paragraphs": [
+        "Comparing restaurant point-of-sale software by its advertised starting price is one of the fastest ways to miss your real annual operating budget. Across the 171 surviving hospitality software platforms cataloged in our 2026 directory, 138 vendors do not publish complete rate cards online and instead require custom sales quotes. Only 15 commercial or freemium vendors publish verified USD pricing pages alongside 18 active open-source repositories with clean SPDX licenses.",
+        "Within the restaurant POS category (35 cataloged platforms), five cloud vendors publish clear 2026 USD pricing that illustrates the core structural split in hospitality billing: per-location flat subscriptions versus per-terminal recurring fees. A plan priced at $49 per month can stay at $49 even when you run four front-of-house tablets, while a $59 per-terminal license quadruples to $236 per month on that same floor plan.",
+        "The reverse can also surprise growing operators. Once you factor in kitchen display system (KDS) screens priced at $20 to $30 per screen per month, modular inventory and staff add-ons, annual billing discounts, and payment processing spreads, the lowest sticker price does not always deliver the lowest total cost of ownership."
+      ],
+      "bullets": [
+        "Per-location billing scales with physical storefronts (Square for Restaurants, Lightspeed Restaurant, Poster POS, Loyverse).",
+        "Per-terminal billing scales with active register stations and handheld devices (KORONA POS).",
+        "Hybrid billing applies when core POS is priced per location, while KDS screens are billed per display (Square KDS and Lightspeed Restaurant KDS add-on).",
+        "Processing structure matters as much as software fees because card volume dwarfs monthly SaaS invoices for busy restaurants."
+      ]
+    },
+    {
+      "heading": "Verified 2026 Cloud Restaurant POS Rate Cards",
+      "paragraphs": [
+        "Every software figure in the table below comes directly from live-verified official vendor pricing pages checked on December 25, 2026. No promotional reseller discounts, negotiated multi-unit enterprise rebates, or unverified third-party estimates are mixed into these baseline numbers.",
+        "Notice how sharply the five vendors diverge on included modules. Poster POS bundles inventory and QR menus inside every published tier, whereas Loyverse keeps its core POS free and prices Advanced Inventory ($25 per month or $250 per year), Employee Management ($25 per month), and Unlimited Sales History ($7 per month) separately per store. KORONA POS prices strictly per terminal and stays processing-agnostic, letting operators bring their own merchant processor quote."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Billing Unit",
+          "Verified 2026 USD Tiers",
+          "Verified Add-Ons & Key Notes"
+        ],
+        "rows": [
+          [
+            "Square for Restaurants",
+            "Per location",
+            "Free $0/mo; Plus $49/mo; Premium $149/mo",
+            "Plus lists 2.5% + $0.15 tap processing. Square KDS costs $30/screen/mo on Plus or $20/screen/mo on Premium."
+          ],
+          [
+            "Lightspeed Restaurant",
+            "Per location",
+            "Starter $69/mo; Essential $189/mo; Premium $399/mo",
+            "KDS add-on is $30/screen/mo. Confirm payment processing rates directly during sales quoting."
+          ],
+          [
+            "KORONA POS",
+            "Per terminal",
+            "Core $59/mo; Retail $79/mo; Plus $99/mo",
+            "Processing-agnostic model allows operators to negotiate independent merchant processing rates."
+          ],
+          [
+            "Poster POS",
+            "Per location",
+            "Mini $26/mo annual ($29 monthly); Business $44/mo ($49 monthly); Pro $62/mo ($69 monthly)",
+            "Includes inventory tools and QR menus across published tiers; annual billing saves about 10%."
+          ],
+          [
+            "Loyverse",
+            "Per location",
+            "Core POS Free ($0/mo)",
+            "Per store: Advanced Inventory $25/mo ($250/yr), Employee Mgmt $25/mo, Unlimited History $7/mo ($57/mo monthly stack)."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Per-Location vs Per-Terminal Scaling Across 1, 2, 5, and 10 Locations",
+      "paragraphs": [
+        "To compare these billing units fairly, you must first define a realistic hardware footprint per restaurant. A small coffee counter often needs just one main register. A neighborhood counter-service shop commonly deploys two terminals. A busy casual restaurant or bar routinely runs three or four registers and handheld ordering devices per location.",
+        "The matrix below calculates exact monthly software totals assuming two register terminals per location (for example, 10 terminals across 5 locations and 20 terminals across 10 locations). For stacked options that separate kitchen displays, the table also shows what happens when every location runs two KDS screens alongside its registers. Processing fees, hardware purchases, and implementation charges are excluded from this software-only view so the licensing curves remain easy to verify."
+      ],
+      "table": {
+        "headers": [
+          "Plan Configuration",
+          "1 Loc (2 Term)",
+          "2 Locs (4 Term)",
+          "5 Locs (10 Term)",
+          "10 Locs (20 Term)",
+          "Annual Total at 10 Locs"
+        ],
+        "rows": [
+          [
+            "Loyverse Full Stack (monthly add-ons)",
+            "$57/mo",
+            "$114/mo",
+            "$285/mo",
+            "$570/mo",
+            "$6,840/yr"
+          ],
+          [
+            "Poster POS Pro (annual billing)",
+            "$62/mo",
+            "$124/mo",
+            "$310/mo",
+            "$620/mo",
+            "$7,440/yr"
+          ],
+          [
+            "Square Plus (base POS only)",
+            "$49/mo",
+            "$98/mo",
+            "$245/mo",
+            "$490/mo",
+            "$5,880/yr"
+          ],
+          [
+            "Square Plus + 2 Square KDS/loc",
+            "$109/mo",
+            "$218/mo",
+            "$545/mo",
+            "$1,090/mo",
+            "$13,080/yr"
+          ],
+          [
+            "Square Premium + 2 Square KDS/loc",
+            "$189/mo",
+            "$378/mo",
+            "$945/mo",
+            "$1,890/mo",
+            "$22,680/yr"
+          ],
+          [
+            "KORONA Core (2 terminals/loc)",
+            "$118/mo",
+            "$236/mo",
+            "$590/mo",
+            "$1,180/mo",
+            "$14,160/yr"
+          ],
+          [
+            "KORONA Plus (2 terminals/loc)",
+            "$198/mo",
+            "$396/mo",
+            "$990/mo",
+            "$1,980/mo",
+            "$23,760/yr"
+          ],
+          [
+            "Lightspeed Starter (base POS only)",
+            "$69/mo",
+            "$138/mo",
+            "$345/mo",
+            "$690/mo",
+            "$8,280/yr"
+          ],
+          [
+            "Lightspeed Essential + 2 KDS/loc",
+            "$249/mo",
+            "$498/mo",
+            "$1,245/mo",
+            "$2,490/mo",
+            "$29,880/yr"
+          ],
+          [
+            "Lightspeed Premium (base POS only)",
+            "$399/mo",
+            "$798/mo",
+            "$1,995/mo",
+            "$3,990/mo",
+            "$47,880/yr"
+          ]
+        ]
+      },
+      "bullets": [
+        "At 10 locations with 2 terminals each, Square Plus base software costs $5,880 per year, whereas KORONA Core costs $14,160 per year ($8,280 higher in software alone).",
+        "Adding just 2 KDS screens per location more than doubles Square Plus software spend from $490/mo to $1,090/mo at 10 locations.",
+        "If each of those 10 locations grows to 3 terminals (30 total terminals), KORONA Core rises to $1,770/mo ($21,240/yr) and KORONA Plus rises to $2,970/mo ($35,640/yr), while per-location base tiers do not increase.",
+        "At 10 locations running 4 terminals each (40 total terminals), KORONA Plus reaches $3,960/mo ($47,520/yr), virtually matching Lightspeed Premium base software at $3,990/mo ($47,880/yr)."
+      ]
+    },
+    {
+      "heading": "Terminal Break-Even Thresholds: When Per-Location Wins Immediately",
+      "paragraphs": [
+        "Because per-terminal fees rise linearly with every extra cash drawer or bar screen, there is a fixed crossover point for each pair of competing plans. Dividing the per-location monthly fee by the per-terminal monthly fee tells you the exact terminal count where both software bills match.",
+        "Notice that these crossovers are software-only benchmarks. A venue with three registers does not automatically lose money on a per-terminal POS if it negotiates lower card-processing rates on high monthly volume, as analyzed in the processing section later in this guide."
+      ],
+      "table": {
+        "headers": [
+          "Per-Location Plan",
+          "Per-Terminal Plan",
+          "Exact Crossover",
+          "Practical Procurement Takeaway"
+        ],
+        "rows": [
+          [
+            "Square Plus ($49/loc)",
+            "KORONA Core ($59/term)",
+            "0.83 terminals/loc",
+            "Square Plus is cheaper on software starting at the very first terminal."
+          ],
+          [
+            "Lightspeed Starter ($69/loc)",
+            "KORONA Core ($59/term)",
+            "1.17 terminals/loc",
+            "KORONA Core wins only for 1-terminal sites; Lightspeed Starter wins at 2+ terminals."
+          ],
+          [
+            "Poster Pro monthly ($69/loc)",
+            "KORONA Core ($59/term)",
+            "1.17 terminals/loc",
+            "Poster Pro beats KORONA Core at 2+ terminals while including QR menus and inventory."
+          ],
+          [
+            "Square Premium ($149/loc)",
+            "KORONA Plus ($99/term)",
+            "1.51 terminals/loc",
+            "Square Premium costs less on software once a venue operates 2 or more terminals."
+          ],
+          [
+            "Lightspeed Essential ($189/loc)",
+            "KORONA Plus ($99/term)",
+            "1.91 terminals/loc",
+            "Nearly identical at 2 terminals ($189 vs $198); Lightspeed pulls ahead at 3+ terminals."
+          ],
+          [
+            "Square Premium ($149/loc)",
+            "KORONA Core ($59/term)",
+            "2.53 terminals/loc",
+            "KORONA Core beats Square Premium at 1 to 2 terminals ($59 or $118 vs $149)."
+          ],
+          [
+            "Lightspeed Essential ($189/loc)",
+            "KORONA Core ($59/term)",
+            "3.20 terminals/loc",
+            "KORONA Core saves money up to 3 terminals ($177 vs $189); Essential wins at 4+."
+          ],
+          [
+            "Lightspeed Premium ($399/loc)",
+            "KORONA Plus ($99/term)",
+            "4.03 terminals/loc",
+            "KORONA Plus costs less at 1 to 4 terminals ($99 to $396 vs $399); Lightspeed wins at 5+."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Kitchen Display System (KDS) Add-On Math: The Hidden Multiplier",
+      "paragraphs": [
+        "Many restaurants assume kitchen screens are bundled inside mid-tier POS subscriptions. Among our verified 2026 rate cards, both Square and Lightspeed bill KDS screens separately per device per month. On Lightspeed Restaurant, the verified KDS add-on is $30 per screen per month. On Square, Square KDS costs $30 per screen per month on Square Plus, but drops to $20 per screen per month on Square Premium.",
+        "That $10 per-screen discount creates an exact mathematical crossover between Square Plus and Square Premium. Square Premium costs $100 per month more in base fee ($149 versus $49). Every KDS screen recovers $10 of that gap. Therefore, on pure license fees alone, a single location breaks even at exactly 10 KDS screens: $49 + (10 x $30) = $349 per month, and $149 + (10 x $20) = $349 per month.",
+        "For normal independent restaurants operating 1 to 4 kitchen displays, Square Plus plus KDS still saves $60 to $90 per location per month compared with Square Premium plus KDS. You should only upgrade to Square Premium below 10 screens if you specifically need Square Premium features rather than the KDS discount itself."
+      ],
+      "bullets": [
+        "1 KDS screen per location: Square Plus totals $79/mo vs Square Premium at $169/mo (Plus saves $90/mo or $1,080/yr).",
+        "2 KDS screens per location: Square Plus totals $109/mo vs Square Premium at $189/mo (Plus saves $80/mo or $960/yr).",
+        "4 KDS screens per location: Square Plus totals $169/mo vs Square Premium at $229/mo (Plus saves $60/mo or $720/yr).",
+        "6 KDS screens per location: Square Plus totals $229/mo vs Square Premium at $269/mo (Plus saves $40/mo or $480/yr).",
+        "10 KDS screens per location: Both plans tie at $349/mo; at 11+ screens, Square Premium is cheaper by $10 per extra screen."
+      ]
+    },
+    {
+      "heading": "Payment Processing Fees and the Processing-Agnostic Offset",
+      "paragraphs": [
+        "For almost every restaurant processing more than $20,000 per month in card sales, payment processing costs exceed POS software subscriptions by a wide margin. Square for Restaurants Plus lists a verified tap processing rate of 2.5% plus $0.15 per transaction. Because the $0.15 fixed fee represents a larger slice of small checks, your effective percentage rate climbs sharply for coffee shops and quick-service cafes.",
+        "At a $10 average ticket, 2.5% + $0.15 equals $0.40 per transaction, or a 4.00% effective rate. At a $25 average ticket, the fee is $0.78, or 3.10% effective. At a $50 average ticket, the fee is $1.40, or 2.80% effective. At a $100 group ticket, it falls to $2.65, or 2.65% effective. Note that Square Free, Square Premium, Lightspeed Restaurant, Poster POS, and Loyverse payment processing terms vary by contract, region, and card type and must be confirmed directly on official vendor quotes.",
+        "This effective-rate math explains why some high-volume operators choose a processing-agnostic per-terminal system like KORONA POS despite higher software fees. If a restaurant negotiates an independent merchant account that cuts its effective card rate by an illustrative 0.30% to 0.50% (30 to 50 basis points), those monthly savings can easily erase the software gap."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Card Volume",
+          "Avg Ticket",
+          "Est. Monthly Txns",
+          "Square Plus Tap Fee (2.5% + $0.15)",
+          "Effective Rate",
+          "Illustrative Savings at -0.30%",
+          "Illustrative Savings at -0.50%"
+        ],
+        "rows": [
+          [
+            "$20,000",
+            "$25",
+            "800",
+            "$620.00/mo",
+            "3.10%",
+            "$60.00/mo",
+            "$100.00/mo"
+          ],
+          [
+            "$50,000",
+            "$35",
+            "1,429",
+            "$1,464.29/mo",
+            "2.93%",
+            "$150.00/mo",
+            "$250.00/mo"
+          ],
+          [
+            "$100,000",
+            "$40",
+            "2,500",
+            "$2,875.00/mo",
+            "2.88%",
+            "$300.00/mo",
+            "$500.00/mo"
+          ],
+          [
+            "$200,000",
+            "$50",
+            "4,000",
+            "$5,600.00/mo",
+            "2.80%",
+            "$600.00/mo",
+            "$1,000.00/mo"
+          ]
+        ]
+      },
+      "bullets": [
+        "1 location, 2 terminals: KORONA Core ($118/mo) costs $69/mo more than Square Plus ($49/mo). An illustrative 0.30% rate spread offsets that gap at $23,000/mo in card sales (or $13,800/mo at 0.50%).",
+        "1 location, 3 terminals: KORONA Core ($177/mo) costs $128/mo more than Square Plus ($49/mo). Offset occurs at $42,667/mo (0.30% spread) or $25,600/mo (0.50% spread).",
+        "5 locations, 10 terminals: KORONA Core ($590/mo) costs $345/mo more than Square Plus ($245/mo). Offset occurs at $115,000/mo combined card volume (0.30% spread) or $69,000/mo (0.50% spread).",
+        "Always check whether a lower quoted merchant fee carries monthly PCI fees, gateway fees, batch fees, or long-term cancellation clauses before comparing net savings."
+      ]
+    },
+    {
+      "heading": "Annual Billing Discounts and Practical Buying Checklist",
+      "paragraphs": [
+        "Even within per-location subscriptions, billing cadence changes annual cash outlay. Poster POS reduces all three plans by roughly 10% on annual billing: Mini drops from $29 to $26 per month (saving $36 per year per location), Business from $49 to $44 (saving $60 per year), and Pro from $69 to $62 (saving $84 per year). Loyverse Advanced Inventory drops from $25 per month ($300 per year) to $250 per year when paid annually, saving $50 per store per year.",
+        "Operators with in-house technical support can also review open-source hospitality options tracked in our verified directory, such as NexoPOS (GPL-3.0, 1,324 stars) or URY (AGPL-3.0, 449 stars). While open-source software eliminates recurring per-terminal license fees, self-hosting introduces cloud server hosting, backup maintenance, hardware setup, and payment terminal integration costs that must be budgeted honestly."
+      ],
+      "bullets": [
+        "Count every active front-of-house terminal, bar screen, patio handheld, and kitchen display screen before requesting any quote.",
+        "Separate pure software fees from card processing percentages, especially if your average check is under $25 where fixed per-tap cents weigh heavier.",
+        "Ask every vendor to disclose mandatory contract length, cancellation fees, onboarding fees, and annual price-escalation caps in writing.",
+        "Confirm separately with qualified professionals for payroll/tip-credit tax rules, liquor licensing, local food-safety/HACCP recordkeeping, and PCI-DSS validation requirements."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is a per-location POS cheaper than a per-terminal POS?",
+      "a": "On pure software licensing, Square Plus ($49/mo per location) beats KORONA Core ($59/mo per terminal) even at 1 terminal. Lightspeed Starter ($69/mo) and Poster Pro monthly ($69/mo) beat KORONA Core once a venue operates 2 or more terminals. High-tier plans like Lightspeed Premium ($399/mo) only become cheaper than KORONA Plus ($99/terminal) at 5 or more terminals per location."
+    },
+    {
+      "q": "Does upgrading from Square Plus to Square Premium save money on KDS screens?",
+      "a": "Only at 11 or more KDS screens at the same location. Square Premium lowers Square KDS from $30 to $20 per screen ($10 savings per screen), while raising the base POS fee by $100/mo ($149 vs $49). Both plans tie at exactly 10 KDS screens ($349/mo). For 1 to 9 screens, Square Plus plus KDS is cheaper unless you specifically need Square Premium features."
+    },
+    {
+      "q": "How much does Loyverse actually cost once a restaurant adds inventory and staff tracking?",
+      "a": "Loyverse core POS is $0/mo, but adding Advanced Inventory ($25/mo, or $250/yr annually), Employee Management ($25/mo), and Unlimited Sales History ($7/mo) brings a single store to $57/mo ($684/yr) on monthly billing, or $634/yr ($52.83/mo equivalent) if Advanced Inventory is paid annually."
+    },
+    {
+      "q": "How much does a $0.15 fixed tap fee affect small-ticket cafes on Square Plus?",
+      "a": "At 2.5% + $0.15 per tap, the fixed $0.15 fee adds 1.50 percentage points on a $10 order (4.00% effective rate) and 1.00 percentage point on a $15 order (3.50% effective rate). At a $50 table check, the fixed fee drops to 0.30 percentage points (2.80% effective rate)."
+    },
+    {
+      "q": "Why might a 5-location restaurant pay more for KORONA POS software than Square Plus?",
+      "a": "KORONA POS is processing-agnostic. At 5 locations with 2 terminals each, KORONA Core costs $590/mo versus $245/mo for Square Plus base software (a $345/mo gap). If independent merchant processing lowers the effective card rate by an illustrative 0.30%, the restaurant breaks even at $115,000 in combined monthly card sales and saves money above that mark."
+    },
+    {
+      "q": "Does Poster POS include inventory and QR menus in its $26 to $69 pricing?",
+      "a": "Yes. Based on Poster POS's verified 2026 pricing page, inventory and QR menus are included across Mini ($26/mo annual, $29 monthly), Business ($44/mo annual, $49 monthly), and Pro ($62/mo annual, $69 monthly), saving roughly 10% when billed annually."
+    },
+    {
+      "q": "Does this pricing guide verify PCI-DSS or payroll compliance for these POS systems?",
+      "a": "No. This guide compares publicly verified software subscription and published processing figures only. Merchants remain responsible for PCI-DSS validation, payroll and tip-credit tax filings, liquor licensing rules, and local food-safety or HACCP requirements."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Square for Restaurants Pricing (Verified 2026-12-25)",
+      "url": "https://squareup.com/us/en/point-of-sale/restaurants/pricing"
+    },
+    {
+      "label": "Square KDS Pricing (Verified 2026-12-25)",
+      "url": "https://squareup.com/us/en/point-of-sale/restaurants/kitchen-display-system"
+    },
+    {
+      "label": "Lightspeed Restaurant Pricing (Verified 2026-12-25)",
+      "url": "https://www.lightspeedhq.com/pos/restaurant/pricing/"
+    },
+    {
+      "label": "KORONA POS Pricing (Verified 2026-12-25)",
+      "url": "https://koronapos.com/pricing/"
+    },
+    {
+      "label": "Poster POS Pricing (Verified 2026-12-25)",
+      "url": "https://joinposter.com/en/pricing"
+    },
+    {
+      "label": "Loyverse Pricing (Verified 2026-12-25)",
+      "url": "https://loyverse.com/pricing"
+    }
+  ]
+}

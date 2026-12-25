@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "menu-motmot-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "menu-motmot-dir-dev",
+      "routes": [
+        {
+          "pattern": "menumotmot-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "d30bdd3b3ad36c52730388a4e8f8d48f"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "menu-motmot-dir-db-dev",
+          "database_id": "30a2122c-5b13-4536-99d6-ce21144b8e3a"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "menu-motmot-dir",
+      "routes": [
+        {
+          "pattern": "menumotmot.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "47 21 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "d30bdd3b3ad36c52730388a4e8f8d48f"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "menu-motmot-dir-db",
+          "database_id": "c1447765-012f-496a-8691-19417a52a637"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

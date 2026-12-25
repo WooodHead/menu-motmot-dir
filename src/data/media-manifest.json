@@ -1,0 +1,1226 @@
+{
+  "toast": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "skytab": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "revel-systems": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "touchbistro": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "spoton": {
+    "logo": "/media/items/logos/spoton.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spoton.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lightspeed-restaurant": {
+    "logo": "/media/items/logos/lightspeed-restaurant.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lightspeed-restaurant.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hungerrush": {
+    "logo": "/media/items/logos/hungerrush.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hungerrush.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "talech": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "loyverse": {
+    "logo": "/media/items/logos/loyverse.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/loyverse.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clover": {
+    "logo": "/media/items/logos/clover.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clover.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aloha-pos": {
+    "logo": "/media/items/logos/aloha-pos.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "korona-pos": {
+    "logo": "/media/items/logos/korona-pos.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/korona-pos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "poster-pos": {
+    "logo": "/media/items/logos/poster-pos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/poster-pos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "heartland-restaurant": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "square-restaurants": {
+    "logo": "/media/items/logos/square-restaurants.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-restaurants.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "oracle-simphony": {
+    "logo": "/media/items/logos/oracle-simphony.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/oracle-simphony.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brink-pos": {
+    "logo": "/media/items/logos/brink-pos.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/brink-pos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cake-pos": {
+    "logo": "/media/items/logos/cake-pos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cake-pos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lavu": {
+    "logo": "/media/items/logos/lavu.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/lavu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "go-tab": {
+    "logo": "/media/items/logos/go-tab.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/go-tab.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "upserve": {
+    "logo": "/media/items/logos/upserve.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/upserve.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "union-pos": {
+    "logo": "/media/items/logos/union-pos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/union-pos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storehub": {
+    "logo": "/media/items/logos/storehub.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storehub.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zettle-pos": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "sumup-pos": {
+    "logo": "/media/items/logos/sumup-pos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sumup-pos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "eats365": {
+    "logo": "/media/items/logos/eats365.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/eats365.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sapaad": {
+    "logo": "/media/items/logos/sapaad.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sapaad.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "epos-now": {
+    "logo": "/media/items/logos/epos-now.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/epos-now.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "impos": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "petpooja": {
+    "logo": "/media/items/logos/petpooja.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petpooja.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bepoz": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "posist": {
+    "logo": "/media/items/logos/posist.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/posist.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "future-pos": {
+    "logo": "/media/items/logos/future-pos.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "tabology": {
+    "logo": "/media/items/logos/tabology.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tabology.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "reelo": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "slickpos": {
+    "logo": "/media/items/logos/slickpos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slickpos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kounta": {
+    "logo": "/media/items/logos/kounta.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kounta.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tevalis": {
+    "logo": "/media/items/logos/tevalis.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tevalis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flutter-pos-system": {
+    "logo": "/media/items/logos/flutter-pos-system.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/flutter-pos-system.jpg",
+    "previewSource": "github-og"
+  },
+  "orderrestro": {
+    "logo": "/media/items/logos/orderrestro.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/orderrestro.jpg",
+    "previewSource": "github-og"
+  },
+  "flocafe": {
+    "logo": "/media/items/logos/flocafe.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/flocafe.jpg",
+    "previewSource": "github-og"
+  },
+  "linga-pos": {
+    "logo": "/media/items/logos/linga-pos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/linga-pos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "focus-pos": {
+    "logo": "/media/items/logos/focus-pos.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/focus-pos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ury-pos": {
+    "logo": "/media/items/logos/ury-pos.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/ury-pos.jpg",
+    "previewSource": "github-og"
+  },
+  "restopos": {
+    "logo": "/media/items/logos/restopos.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/restopos.jpg",
+    "previewSource": "github-og"
+  },
+  "popmenu": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "ury-rms": {
+    "logo": "/media/items/logos/ury-rms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ury-rms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chownow": {
+    "logo": "/media/items/logos/chownow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/chownow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bentobox": {
+    "logo": "/media/items/logos/bentobox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bentobox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "owner": {
+    "logo": "/media/items/logos/owner.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/owner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gloriafood": {
+    "logo": "/media/items/logos/gloriafood.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gloriafood.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nexopos": {
+    "logo": "/media/items/logos/nexopos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nexopos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "olo": {
+    "logo": "/media/items/logos/olo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/olo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flipdish": {
+    "logo": "/media/items/logos/flipdish.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/flipdish.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stream-orders": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "deliverect": {
+    "logo": "/media/items/logos/deliverect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/deliverect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "slicelife": {
+    "logo": "/media/items/logos/slicelife.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slicelife.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snackpass": {
+    "logo": "/media/items/logos/snackpass.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/snackpass.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cuboh": {
+    "logo": "/media/items/logos/cuboh.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cuboh.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lunchbox": {
+    "logo": "/media/items/logos/lunchbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lunchbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tryotter": {
+    "logo": "/media/items/logos/tryotter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tryotter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "incentivio": {
+    "logo": "/media/items/logos/incentivio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/incentivio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sociavore": {
+    "logo": "/media/items/logos/sociavore.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sociavore.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "upmenu": {
+    "logo": "/media/items/logos/upmenu.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/upmenu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "thanx": {
+    "logo": "/media/items/logos/thanx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/thanx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spendgo": {
+    "logo": "/media/items/logos/spendgo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spendgo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ordering-co": {
+    "logo": "/media/items/logos/ordering-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ordering-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chowly": {
+    "logo": "/media/items/logos/chowly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/chowly.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "itsacheckmate": {
+    "logo": "/media/items/logos/itsacheckmate.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/itsacheckmate.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "menu-drive": {
+    "logo": "/media/items/logos/menu-drive.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/menu-drive.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "order-mark": {
+    "logo": "/media/items/logos/order-mark.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/order-mark.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sunday-app": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "urbanpiper": {
+    "logo": "/media/items/logos/urbanpiper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/urbanpiper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bopple": {
+    "logo": "/media/items/logos/bopple.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bopple.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "restolabs": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "foodiv": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "zuppler": {
+    "logo": "/media/items/logos/zuppler.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zuppler.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mr-yum": {
+    "logo": "/media/items/logos/mr-yum.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mr-yum.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "applova": {
+    "logo": "/media/items/logos/applova.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/applova.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "menufy": {
+    "logo": "/media/items/logos/menufy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/menufy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sauced": {
+    "logo": "/media/items/logos/sauced.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sauced.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pizzaql": {
+    "logo": "/media/items/logos/pizzaql.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pizzaql.jpg",
+    "previewSource": "github-og"
+  },
+  "craver": {
+    "logo": "/media/items/logos/craver.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/craver.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jairi-resto": {
+    "logo": "/media/items/logos/jairi-resto.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/jairi-resto.jpg",
+    "previewSource": "github-og"
+  },
+  "tock": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "tastyigniter": {
+    "logo": "/media/items/logos/tastyigniter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tastyigniter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "eatapp": {
+    "logo": "/media/items/logos/eatapp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/eatapp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "resy": {
+    "logo": "/media/items/logos/resy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/resy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tableagent": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "sevenrooms": {
+    "logo": "/media/items/logos/sevenrooms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sevenrooms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tablein": {
+    "logo": "/media/items/logos/tablein.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tablein.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wisely": {
+    "logo": "/media/items/logos/wisely.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wisely.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yelp-guest": {
+    "logo": "/media/items/logos/yelp-guest.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yelp-guest.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waitwhile": {
+    "logo": "/media/items/logos/waitwhile.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waitwhile.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tablesready": {
+    "logo": "/media/items/logos/tablesready.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tablesready.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "covermanager": {
+    "logo": "/media/items/logos/covermanager.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/covermanager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hostme": {
+    "logo": "/media/items/logos/hostme.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hostme.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opentable": {
+    "logo": "/media/items/logos/opentable.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/opentable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zenchef": {
+    "logo": "/media/items/logos/zenchef.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zenchef.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "novadine": {
+    "logo": "/media/items/logos/novadine.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "quandoo": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "thefork-manager": {
+    "logo": "/media/items/logos/thefork-manager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/thefork-manager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "orders2me": {
+    "logo": "/media/items/logos/orders2me.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "now-book-it": {
+    "logo": "/media/items/logos/now-book-it.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/now-book-it.jpg",
+    "previewSource": "og-image"
+  },
+  "chope": {
+    "logo": "/media/items/logos/chope.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/chope.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "designmynight": {
+    "logo": "/media/items/logos/designmynight.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/designmynight.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "resdiary": {
+    "logo": "/media/items/logos/resdiary.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/resdiary.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "seven-shifts-wait": {
+    "logo": "/media/items/logos/seven-shifts-wait.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/seven-shifts-wait.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tablecheck": {
+    "logo": "/media/items/logos/tablecheck.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tablecheck.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "carbonara": {
+    "logo": "/media/items/logos/carbonara.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/carbonara.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tableo": {
+    "logo": "/media/items/logos/tableo.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tableo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aleno": {
+    "logo": "/media/items/logos/aleno.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aleno.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mozrest": {
+    "logo": "/media/items/logos/mozrest.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mozrest.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dish-reservation": {
+    "logo": "/media/items/logos/dish-reservation.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dish-reservation.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "superb-experience": {
+    "logo": "/media/items/logos/superb-experience.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/superb-experience.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tripleseat": {
+    "logo": "/media/items/logos/tripleseat.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tripleseat.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "perfect-venue": {
+    "logo": "/media/items/logos/perfect-venue.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/perfect-venue.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gather-events": {
+    "logo": "/media/items/logos/gather-events.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gather-events.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "resos": {
+    "logo": "/media/items/logos/resos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/resos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bookenda": {
+    "logo": "/media/items/logos/bookenda.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bookenda.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "qloapps": {
+    "logo": "/media/items/logos/qloapps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qloapps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waitlist-me": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/waitlist-me.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tableshare": {
+    "logo": "/media/items/logos/tableshare.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tableshare.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easyappointments": {
+    "logo": "/media/items/logos/easyappointments.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easyappointments.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fresh-kds": {
+    "logo": "/media/items/logos/fresh-kds.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fresh-kds.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expedite-kds": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "alfio": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/alfio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kitchen-sync": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "expo-kds": {
+    "logo": "/media/items/logos/expo-kds.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/expo-kds.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kds-kitchenhub": {
+    "logo": "/media/items/logos/kds-kitchenhub.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kds-kitchenhub.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kiosk-buddy": {
+    "logo": "/media/items/logos/kiosk-buddy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kiosk-buddy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "grubtech": {
+    "logo": "/media/items/logos/grubtech.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/grubtech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-kds": {
+    "logo": "/media/items/logos/square-kds.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-kds.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gochek": {
+    "logo": "/media/items/logos/gochek.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gochek.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "qsr-automations": {
+    "logo": "/media/items/logos/qsr-automations.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qsr-automations.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kitchen-brains": {
+    "logo": "/media/items/logos/kitchen-brains.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kitchen-brains.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jolt": {
+    "logo": "/media/items/logos/jolt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jolt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zenput": {
+    "logo": "/media/items/logos/zenput.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zenput.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kitchen-united": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/kitchen-united.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "safetyculture": {
+    "logo": "/media/items/logos/safetyculture.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/safetyculture.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "operandio": {
+    "logo": "/media/items/logos/operandio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/operandio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xpress-kds": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/xpress-kds.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kitchen-star": {
+    "logo": "/media/items/logos/kitchen-star.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kitchen-star.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "squadle": {
+    "logo": "/media/items/logos/squadle.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/squadle.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nory": {
+    "logo": "/media/items/logos/nory.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nory.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "7shifts": {
+    "logo": "/media/items/logos/7shifts.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/7shifts.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sling": {
+    "logo": "/media/items/logos/sling.png",
+    "logoSource": "site-icon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "homebase": {
+    "logo": "/media/items/logos/homebase.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/homebase.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hotschedules": {
+    "logo": "/media/items/logos/hotschedules.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hotschedules.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "meazureup": {
+    "logo": "/media/items/logos/meazureup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/meazureup.jpg",
+    "previewSource": "og-image"
+  },
+  "harri": {
+    "logo": "/media/items/logos/harri.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/harri.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "restaurant-systems-pro": {
+    "logo": "/media/items/logos/restaurant-systems-pro.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/restaurant-systems-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deputy": {
+    "logo": "/media/items/logos/deputy.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/deputy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "push-operations": {
+    "logo": "/media/items/logos/push-operations.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/push-operations.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expandshare": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "ury-mosaic": {
+    "logo": "/media/items/logos/ury-mosaic.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/ury-mosaic.jpg",
+    "previewSource": "github-og"
+  },
+  "when-i-work": {
+    "logo": "/media/items/logos/when-i-work.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/when-i-work.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "haris-rms": {
+    "logo": "/media/items/logos/haris-rms.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/haris-rms.jpg",
+    "previewSource": "github-og"
+  },
+  "wisetail": {
+    "logo": "/media/items/logos/wisetail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wisetail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kickfin": {
+    "logo": "/media/items/logos/kickfin.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/kickfin.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tiphaus": {
+    "logo": "/media/items/logos/tiphaus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tiphaus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gratshare": {
+    "logo": "/media/items/logos/gratshare.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gratshare.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "marginedge": {
+    "logo": "/media/items/logos/marginedge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/marginedge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "marketman": {
+    "logo": "/media/items/logos/marketman.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/marketman.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "craftable": {
+    "logo": "/media/items/logos/craftable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/craftable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bluecart": {
+    "logo": "/media/items/logos/bluecart.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bluecart.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "meez": {
+    "logo": "/media/items/logos/meez.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/meez.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xtrachef": {
+    "logo": "/media/items/logos/xtrachef.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/xtrachef.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kitchencut": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "restaurant365": {
+    "logo": "/media/items/logos/restaurant365.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/restaurant365.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "galley": {
+    "logo": "/media/items/logos/galley.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/galley.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jelly": {
+    "logo": "/media/items/logos/jelly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jelly.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "synergy-suite": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "apicbase": {
+    "logo": "/media/items/logos/apicbase.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/apicbase.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "supy": {
+    "logo": "/media/items/logos/supy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/supy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "altametrics": {
+    "logo": "/media/items/logos/altametrics.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/altametrics.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tenzo": {
+    "logo": "/media/items/logos/tenzo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tenzo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crunchtime": {
+    "logo": "/media/items/logos/crunchtime.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/crunchtime.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clearcog": {
+    "logo": "/media/items/logos/clearcog.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clearcog.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lineup-ai": {
+    "logo": "/media/items/logos/lineup-ai.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/lineup-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "plate-iq": {
+    "logo": "/media/items/logos/plate-iq.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/plate-iq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rekki": {
+    "logo": "/media/items/logos/rekki.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rekki.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pepper-co": {
+    "logo": "/media/items/logos/pepper-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pepper-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cut-and-dry": {
+    "logo": "/media/items/logos/cut-and-dry.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cut-and-dry.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "procurant": {
+    "logo": "/media/items/logos/procurant.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/procurant.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "choco": {
+    "logo": "/media/items/logos/choco.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/choco.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bevspot": {
+    "logo": "/media/items/logos/bevspot.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bevspot.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yellow-dog": {
+    "logo": "/media/items/logos/yellow-dog.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yellow-dog.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "barmetrix": {
+    "logo": "/media/items/logos/barmetrix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/barmetrix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "partender": {
+    "logo": "/media/items/logos/partender.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/partender.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sculpture-hosp": {
+    "logo": "/media/items/logos/sculpture-hosp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sculpture-hosp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "birchstreet": {
+    "logo": "/media/items/logos/birchstreet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/birchstreet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "orderly": {
+    "logo": "/media/items/logos/orderly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/orderly.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "foodager": {
+    "logo": "/media/items/logos/foodager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/foodager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "optimum-control": {
+    "logo": "/media/items/logos/optimum-control.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/optimum-control.jpg",
+    "previewSource": "og-image"
+  },
+  "davinci-cost": {
+    "logo": "/media/items/logos/davinci-cost.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/davinci-cost.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shogo": {
+    "logo": "/media/items/logos/shogo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shogo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "davo": {
+    "logo": "/media/items/logos/davo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/davo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "erpnext-hosp": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "mealie": {
+    "logo": "/media/items/logos/mealie.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mealie.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inventree": {
+    "logo": "/media/items/logos/inventree.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inventree.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "openboxes": {
+    "logo": "/media/items/logos/openboxes.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/openboxes.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "foodics": {
+    "logo": "/media/items/logos/foodics.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/foodics.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "grocy": {
+    "logo": "/media/items/logos/grocy.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/grocy.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

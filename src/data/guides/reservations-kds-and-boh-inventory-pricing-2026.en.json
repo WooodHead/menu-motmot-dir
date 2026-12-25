@@ -1,0 +1,348 @@
+{
+  "slug": "reservations-kds-and-boh-inventory-pricing-2026",
+  "title": "Reservations, KDS, and Back-of-House Inventory Pricing Guide (2026)",
+  "subtitle": "How to budget the non-POS restaurant tech stack across Eat App, 7shifts, Square KDS, MarginEdge, MarketMan, meez, and BlueCart for 1-unit, 3-unit, and 5-unit groups.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational restaurant software pricing reference only; does not constitute food-safety/HACCP certification, liquor-licensing advice, payroll/tip-credit tax compliance, or PCI-DSS compliance sign-off.",
+  "sections": [
+    {
+      "heading": "Why the Non-POS Stack Often Costs More Than the Register",
+      "paragraphs": [
+        "Most restaurant operators start software budgeting with the point-of-sale subscription and treat everything outside the dining-room terminal as a minor add-on. Across Menu Motmot's 2026 catalog of 171 active, logo-verified restaurant platforms, that assumption breaks down quickly. Point-of-sale systems account for only 35 of the 171 platforms, while the three operational layers covered in this guide—table reservations (33 platforms), kitchen display and shift coordination (31 platforms), and back-of-house inventory (39 platforms)—make up 103 platforms combined. The remaining 33 platforms cover online ordering.",
+        "Published pricing transparency is also uneven across these categories. Only 33 of the 171 catalog platforms publish structured pricing or clean open-source licensing (5 freemium, 10 commercial, and 18 open-source), while 138 require a custom sales quote. For operators comparing real monthly cash outflow before calling sales reps, seven live-verified 2026 USD rate cards anchor the non-POS budget: Eat App, 7shifts, Square KDS, MarginEdge, MarketMan, meez, and BlueCart.",
+        "Once a dining room scales past a single shift and a spreadsheet, back-of-house inventory and invoice processing typically become the single largest software line item. A full-service restaurant running MarginEdge or MarketMan alongside paid reservation, scheduling, and kitchen screen tools regularly spends $580 to $870 per location per month before adding core POS fees, payment processing, or online ordering commissions."
+      ],
+      "bullets": [
+        "Per-location pricing multiplies linearly with each new storefront (Eat App, 7shifts, MarginEdge, MarketMan, BlueCart).",
+        "Per-terminal pricing scales with station count inside each kitchen (Square KDS at $30 or $20 per screen per month).",
+        "Flat-tier pricing stays constant across locations until you attach per-location modules (meez Starter and Premium base plans, plus $50 per location for Inventory).",
+        "Prerequisite dependencies hide inside POS plans: Square KDS requires an active Square for Restaurants plan (Plus at $49 per location or Premium at $149 per location for the stated KDS rates)."
+      ]
+    },
+    {
+      "heading": "2026 Verified Vendor Rate Cards at a Glance",
+      "paragraphs": [
+        "The table below consolidates the seven live-verified 2026 USD non-POS rate cards in Menu Motmot. Every figure reflects publicly posted vendor pricing pages verified on December 25, 2026. Where a vendor highlights an annual discount without listing every corresponding monthly tier separately, the exact published condition is stated rather than inferred.",
+        "Note two structural details before comparing headline numbers. First, meez prices its core recipe workspace on a flat tier rather than per location, which changes multi-unit math dramatically at 3 and 5 restaurants. Second, BlueCart pairs monthly venue fees with a one-time onboarding fee of $500 or more and a 12-month standard contract, making Year-1 cash outlay higher than its monthly starting rate suggests."
+      ],
+      "table": {
+        "headers": [
+          "Vendor & Category",
+          "Pricing Structure",
+          "Entry / Free Tier",
+          "Mid & Top Published Tiers (USD)",
+          "Contract / Annual Billing Note"
+        ],
+        "rows": [
+          [
+            "Eat App (table-reservations)",
+            "Freemium, per location",
+            "Free: $0/mo (100 guests/mo)",
+            "Lite $99/mo; Core $199/mo; Pro $389/mo (annual billing)",
+            "Up to 30% annual discount noted on vendor pricing page"
+          ],
+          [
+            "7shifts (kitchen-display)",
+            "Freemium, per location",
+            "Comp: $0/mo (1 loc, 15 staff)",
+            "Essentials $39.99/mo ann ($44.43/mo monthly); Pro $79.99/mo; Gourmet $134.99/mo",
+            "10% annual savings noted across paid tiers"
+          ],
+          [
+            "Square KDS (kitchen-display)",
+            "Commercial, per screen",
+            "No standalone free KDS tier",
+            "$30/mo per screen on Square Plus; $20/mo per screen on Square Premium",
+            "Requires Square POS plan (Plus $49/loc/mo; Premium $149/loc/mo)"
+          ],
+          [
+            "MarginEdge (boh-inventory)",
+            "Commercial, per location",
+            "No free tier",
+            "$315/mo billed annually ($3,780/yr); $350/mo billed monthly",
+            "Annual billing saves $420/yr per location"
+          ],
+          [
+            "MarketMan (boh-inventory)",
+            "Commercial, per location",
+            "No free tier",
+            "Starter $249/mo; Growth $299/mo; Enterprise from $449/mo",
+            "Commissary add-on sold at $499/mo standalone"
+          ],
+          [
+            "meez (boh-inventory)",
+            "Commercial, flat tier base",
+            "No permanent free tier listed",
+            "Starter $19/mo ann ($39/mo monthly); Premium $159/mo ann ($199/mo monthly)",
+            "Inventory add-on billed per location at $50/mo/loc"
+          ],
+          [
+            "BlueCart (boh-inventory)",
+            "Commercial, per venue",
+            "No free tier",
+            "Starts at $150/mo per venue; most venues ~$250/mo",
+            "$500+ one-time setup fee; 12-month standard term"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Layer-by-Layer Buying Trade-Offs",
+      "paragraphs": [
+        "Table Reservations: Eat App offers one of the cleanest entry ramps among verified reservation systems because small dining rooms can start at $0 per month with up to 100 guests per month. Once cover volume climbs past 100 booked guests monthly, moving to Lite ($99/mo annual) adds predictable flat per-location spending, whereas Core ($199/mo annual) and Pro ($389/mo annual) target multi-shift, high-volume hosts who need deeper automation and reporting. Notice the steep step from Lite to Pro—a $290 per location monthly spread, or $3,480 per location annually—so upgrading only makes sense when automated table turns and guest communication recover at least a few lost covers each week.",
+        "Kitchen Operations and Scheduling: 7shifts sits in the kitchen-display and shift-execution layer of Menu Motmot because modern back-of-house teams treat labor scheduling, tip pooling visibility, and station readiness as one operational workflow. Its Comp plan is free for strictly single-unit venues with up to 15 employees, which eliminates software cost for lean cafes and food trucks. Opening a second location immediately triggers paid pricing—Essentials starts at $39.99/mo per location billed annually ($44.43/mo monthly), Pro runs $79.99/mo, and Gourmet reaches $134.99/mo (with 10% annual savings noted). Note that any labor scheduling or tip-tracking configuration must still be verified against federal, state, and local payroll rules by your accountant; software tools do not certify payroll or tip-credit tax compliance.",
+        "Kitchen Display Hardware Subscriptions: Square KDS prices per active kitchen screen instead of per location, charging $30/mo per screen on Square Plus and $20/mo per screen on Square Premium. That $10 per screen discount looks tempting, yet the underlying Square for Restaurants plan jumps by $100 per location per month (from $49 on Plus to $149 on Premium). Evaluating KDS fees in isolation gives a strict hardware-only breakeven of exactly 10 screens per location ($100 divided by $10). In reality, restaurants should upgrade to Square Premium only when they already need Premium POS features—not purely to shave $10 off each kitchen monitor.",
+        "Back-of-House Inventory, Invoices, and Commissaries: Four verified platforms illustrate fundamentally different back-of-house models. MarginEdge focuses on predictable all-in single-tier pricing at $315/mo annual ($350/mo monthly) with no confusing feature ladder. MarketMan separates scale into Starter ($249/mo), Growth ($299/mo), and Enterprise (from $449/mo), plus a standalone $499/mo commissary add-on for central prep kitchens supplying multiple restaurants. meez stands apart as a recipe-first workspace priced on a flat base tier ($19/mo annual Starter or $159/mo annual Premium) with an optional $50/mo per-location Inventory add-on—an ideal cost structure when a culinary director manages standardized specs across 3 to 5 stores. BlueCart serves wholesale supplier ordering and procurement workflows, starting at $150/mo per venue (most venues around $250/mo) with a $500+ one-time setup fee and a 12-month standard agreement."
+      ]
+    },
+    {
+      "heading": "Combined Non-POS Stack Budgets: 1-Unit, 3-Unit, and 5-Unit Models",
+      "paragraphs": [
+        "Budgeting tools one vendor at a time hides how thresholds, screen counts, and commissary add-ons compound across locations. Below are three realistic non-POS stacks modeled at 1-unit, 3-unit, and 5-unit scale using strictly live-verified 2026 annual rates. Core POS license fees are kept outside the non-POS subtotal so you do not double-count them, and exact Square POS prerequisites are noted immediately below each scenario.",
+        "Stack 1 — Lean Cafe or Counter-Service Group: Pairs Eat App Free (assuming walk-in heavy venues staying under 100 booked guests/mo per store), 7shifts Comp Free at 1 location (automatically upgrading to Essentials $39.99/loc/mo at 3 and 5 locations because Comp is capped at 1 location), 2 Square KDS screens per store on Square Plus ($30/screen/mo), and meez Starter annual ($19/mo flat base) plus the meez Inventory add-on ($50/loc/mo). Notice how flat-tier recipe pricing softens per-unit growth while losing 7shifts Comp eligibility triggers a step-jump between unit 1 and unit 2.",
+        "Stack 2 — Growth Full-Service Group: Upgrades reservations to Eat App Lite ($99/loc/mo annual), labor and prep scheduling to 7shifts Pro ($79.99/loc/mo), kitchen screens to 3 monitors per location on Square Plus ($30/screen/mo), and back-of-house invoice/inventory workflows to MarginEdge annual ($315/loc/mo). Every line item in this stack scales linearly per location, yielding $583.99/mo per store ($7,007.88/yr per store).",
+        "Stack 3 — High-Volume Multi-Station Group with Central Commissary: Combines Eat App Core ($199/loc/mo annual), 7shifts Gourmet ($134.99/loc/mo), 4 Square KDS screens per store on Square Premium ($20/screen/mo), MarketMan Growth ($299/loc/mo), 1 standalone MarketMan Commissary add-on ($499/mo for the 3-unit and 5-unit groups only), and 1 flat-tier meez Premium annual subscription ($159/mo) shared across culinary teams. Shared commissary and flat-tier recipe costs lower the effective monthly non-POS spend per store from $932.32 at 3 units down to $844.59 at 5 units."
+      ],
+      "table": {
+        "headers": [
+          "Stack Scenario & Line Item",
+          "1-Unit / mo",
+          "3-Unit / mo",
+          "5-Unit / mo",
+          "5-Unit / yr"
+        ],
+        "rows": [
+          [
+            "Lean — Eat App Free (<=100 guests/loc/mo)",
+            "$0.00",
+            "$0.00",
+            "$0.00",
+            "$0.00"
+          ],
+          [
+            "Lean — 7shifts Comp Free (1 loc) / Essentials ($39.99 ann)",
+            "$0.00",
+            "$119.97",
+            "$199.95",
+            "$2,399.40"
+          ],
+          [
+            "Lean — Square KDS (2 screens/loc on Plus, $30/screen)",
+            "$60.00",
+            "$180.00",
+            "$300.00",
+            "$3,600.00"
+          ],
+          [
+            "Lean — meez Starter ($19 flat ann) + Inventory ($50/loc)",
+            "$69.00",
+            "$169.00",
+            "$269.00",
+            "$3,228.00"
+          ],
+          [
+            "Lean Non-POS Subtotal (excl. Square Plus $49/loc POS)",
+            "$129.00",
+            "$468.97",
+            "$768.95",
+            "$9,227.40"
+          ],
+          [
+            "Growth — Eat App Lite ($99/loc ann)",
+            "$99.00",
+            "$297.00",
+            "$495.00",
+            "$5,940.00"
+          ],
+          [
+            "Growth — 7shifts Pro ($79.99/loc ann)",
+            "$79.99",
+            "$239.97",
+            "$399.95",
+            "$4,799.40"
+          ],
+          [
+            "Growth — Square KDS (3 screens/loc on Plus, $30/screen)",
+            "$90.00",
+            "$270.00",
+            "$450.00",
+            "$5,400.00"
+          ],
+          [
+            "Growth — MarginEdge ($315/loc ann)",
+            "$315.00",
+            "$945.00",
+            "$1,575.00",
+            "$18,900.00"
+          ],
+          [
+            "Growth Non-POS Subtotal (excl. Square Plus $49/loc POS)",
+            "$583.99",
+            "$1,751.97",
+            "$2,919.95",
+            "$35,039.40"
+          ],
+          [
+            "High-Vol — Eat App Core ($199/loc ann)",
+            "$199.00",
+            "$597.00",
+            "$995.00",
+            "$11,940.00"
+          ],
+          [
+            "High-Vol — 7shifts Gourmet ($134.99/loc ann)",
+            "$134.99",
+            "$404.97",
+            "$674.95",
+            "$8,099.40"
+          ],
+          [
+            "High-Vol — Square KDS (4 screens/loc on Premium, $20/screen)",
+            "$80.00",
+            "$240.00",
+            "$400.00",
+            "$4,800.00"
+          ],
+          [
+            "High-Vol — MarketMan Growth ($299/loc)",
+            "$299.00",
+            "$897.00",
+            "$1,495.00",
+            "$17,940.00"
+          ],
+          [
+            "High-Vol — MarketMan Commissary ($499 standalone)",
+            "$0.00",
+            "$499.00",
+            "$499.00",
+            "$5,988.00"
+          ],
+          [
+            "High-Vol — meez Premium ($159 flat ann)",
+            "$159.00",
+            "$159.00",
+            "$159.00",
+            "$1,908.00"
+          ],
+          [
+            "High-Vol Non-POS Subtotal (excl. Square Premium $149/loc POS)",
+            "$871.99",
+            "$2,796.97",
+            "$4,222.95",
+            "$50,675.40"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Annual vs. Monthly Commitments, Onboarding Fees, and BlueCart Procurement Math",
+      "paragraphs": [
+        "Choosing monthly billing preserves flexibility while validating adoption, yet committing to annual billing unlocks meaningful cash savings once a workflow stabilizes. Across the verified vendors that publish both annual and monthly figures side by side, annual discounts range from 10% (7shifts) to more than 50% (meez Starter). On a 5-unit group using MarginEdge, switching from $350/mo monthly to $315/mo annual saves $175 every month—$2,100 per year—without changing a single product feature.",
+        "BlueCart belongs in a separate procurement calculation whenever your team orders directly from distributors and wants dedicated wholesale ordering workflows alongside or instead of MarginEdge or MarketMan. Because BlueCart carries a $500+ one-time setup fee per venue (under a standard 12-month term) on top of recurring fees starting at $150/mo and typically averaging ~$250/mo, Year-1 budgeting must include onboarding cash up front. At typical ~$250/mo pricing plus a $500 setup fee per venue, Year-1 commitment runs $3,500 for 1 venue, $10,500 for 3 venues, and $17,500 for 5 venues before any custom distributor integrations.",
+        "Finally, remember that software fees exclude physical hardware, network wiring, commercial tablets, wall mounts, tax, and third-party payment processing fees. Treat software budgets and PCI-DSS scoped payment/network design as separate line items reviewed with your merchant processor and IT contractor."
+      ],
+      "table": {
+        "headers": [
+          "Billing / Procurement Comparison",
+          "Monthly Rate (per unit)",
+          "Annual Rate (per unit)",
+          "Annual Savings (1-Unit)",
+          "Annual Savings / Year-1 Cash (5-Unit)"
+        ],
+        "rows": [
+          [
+            "MarginEdge (ann vs mo)",
+            "$350.00/mo",
+            "$315.00/mo",
+            "$420.00/yr saved",
+            "$2,100.00/yr saved"
+          ],
+          [
+            "meez Starter (flat tier, ann vs mo)",
+            "$39.00/mo flat",
+            "$19.00/mo flat",
+            "$240.00/yr saved",
+            "$240.00/yr saved (flat base)"
+          ],
+          [
+            "meez Premium (flat tier, ann vs mo)",
+            "$199.00/mo flat",
+            "$159.00/mo flat",
+            "$480.00/yr saved",
+            "$480.00/yr saved (flat base)"
+          ],
+          [
+            "7shifts Essentials (ann vs mo)",
+            "$44.43/mo",
+            "$39.99/mo",
+            "$53.28/yr saved",
+            "$266.40/yr saved"
+          ],
+          [
+            "BlueCart Entry (12-mo term + $500 setup/venue)",
+            "$150.00/mo start",
+            "12-mo standard",
+            "$2,300.00 Yr-1 total",
+            "$11,500.00 Yr-1 total (incl. $2,500 setup)"
+          ],
+          [
+            "BlueCart Typical (12-mo term + $500 setup/venue)",
+            "~$250.00/mo typical",
+            "12-mo standard",
+            "$3,500.00 Yr-1 total",
+            "$17,500.00 Yr-1 total (incl. $2,500 setup)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Practical Procurement Checklist Before Signing Annual Terms",
+      "paragraphs": [
+        "Before locking in multi-year or 12-month contracts across three separate back-of-house vendors, run a disciplined 30-day pilot with clear success metrics. Most budget overruns happen not from headline license prices, but from duplicate modules, unused seats, or unbudgeted POS tier upgrades."
+      ],
+      "bullets": [
+        "Audit POS prerequisites first: Verify whether Square KDS on Plus ($49/loc/mo POS + $30/screen) or Premium ($149/loc/mo POS + $20/screen) matches your actual station count and POS feature checklist.",
+        "Confirm free-tier ceilings before scaling: Eat App Free stops at 100 guests/mo and 7shifts Comp Free stops at 1 location and 15 staff—budget the jump explicitly before opening unit 2 or peak-season booking surges.",
+        "Separate recipe design from invoice capture: If your executive chef only needs standardized costing sheets across 5 units, meez flat-tier pricing ($19 or $159/mo ann) avoids paying full per-location inventory fees twice.",
+        "Model commissary math at 3+ locations: Once you operate a central prep kitchen, compare MarketMan's standalone $499/mo commissary add-on against duplicating waste tracking inside spreadsheets.",
+        "Document compliance boundaries: Software platforms can log prep checklists, invoice totals, or shift hours, but they do not replace HACCP/food-safety certifications, liquor-licensing filings, payroll/tip-credit tax advice, or PCI-DSS validation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should Square POS fees be included when comparing non-POS KDS budgets?",
+      "a": "Keep them visible as a separate line item. Square KDS charges $30/mo per screen on Square Plus ($49/loc/mo POS) and $20/mo per screen on Square Premium ($149/loc/mo POS). If Square POS is already funded under your register budget, do not double-count it; if you are switching POS vendors solely to access Square KDS, include the $49 or $149 per-location fee in your total cost of ownership."
+    },
+    {
+      "q": "When does upgrading to Square Premium pay off purely on KDS screen fees?",
+      "a": "Purely on the $10/screen/mo discount ($30 down to $20) versus the $100/loc/mo POS step-up ($49 up to $149), breakeven occurs at exactly 10 KDS screens per location. Few single dining rooms run 10 monitors, so upgrade to Premium only when the additional Square POS capabilities justify the $100 monthly difference on their own."
+    },
+    {
+      "q": "Why does meez scale differently than MarginEdge or MarketMan across 5 restaurants?",
+      "a": "MarginEdge ($315/loc/mo ann) and MarketMan ($249–$449+/loc/mo) bill their core platform per location, so a 5-unit group pays 5 times the base price. meez bills its Starter ($19/mo ann) and Premium ($159/mo ann) base plans on a flat tier and charges per location only when you attach the Inventory add-on ($50/mo/loc)."
+    },
+    {
+      "q": "What happens to a 1-unit restaurant using 7shifts Comp Free when it opens a second location?",
+      "a": "7shifts Comp Free covers strictly 1 location and up to 15 staff members. Opening a second location removes Comp eligibility, requiring a paid plan such as Essentials ($39.99/loc/mo annual or $44.43/loc/mo monthly), Pro ($79.99/loc/mo), or Gourmet ($134.99/loc/mo) across locations."
+    },
+    {
+      "q": "Does BlueCart charge setup fees and require an annual contract?",
+      "a": "Yes. BlueCart starts at $150/mo per venue (with most venues paying roughly $250/mo) and notes a one-time setup fee of $500 or more under a standard 12-month term. Always include that upfront setup cost when comparing Year-1 spend against month-to-month tools."
+    },
+    {
+      "q": "Can these back-of-house or scheduling tools certify HACCP food safety or tip-credit tax compliance?",
+      "a": "No. Menu Motmot and the listed vendor rate cards provide informational software pricing only. Software tools may assist with organizing logs, invoices, recipes, or schedules, but they do not constitute food-safety/HACCP certification, liquor-licensing advice, payroll or tip-credit tax compliance, or PCI-DSS compliance sign-off."
+    }
+  ],
+  "sources": [
+    { "label": "Eat App Pricing", "url": "https://restaurant.eatapp.co/pricing" },
+    { "label": "7shifts Pricing", "url": "https://www.7shifts.com/pricing/" },
+    { "label": "Square KDS Pricing", "url": "https://squareup.com/us/en/point-of-sale/restaurants/kitchen-display-system" },
+    { "label": "Square for Restaurants Pricing", "url": "https://squareup.com/us/en/point-of-sale/restaurants/pricing" },
+    { "label": "MarginEdge Pricing", "url": "https://www.marginedge.com/pricing/" },
+    { "label": "MarketMan Pricing", "url": "https://www.marketman.com/pricing-for-restaurant-inventory-management-system" },
+    { "label": "meez Pricing", "url": "https://www.getmeez.com/pricing" },
+    { "label": "BlueCart Pricing", "url": "https://www.bluecart.com/pricing" }
+  ]
+}
